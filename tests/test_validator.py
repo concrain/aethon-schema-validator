@@ -157,3 +157,48 @@ class TestValidateByName:
         monkeypatch.setenv("AETHON_SCHEMAS_DIR", str(schemas_dir))
         result = validate_by_name({"name": "Zoe", "age": 10}, "simple")
         assert result.valid is True
+
+
+class TestValidateFixtureSchema:
+    """Tests using the on-disk fixture schema."""
+
+    def test_valid_payload_against_fixture(self, fixtures_dir: Path) -> None:
+        """Valid data passes fixture schema validation."""
+        result = validate_file(
+            {"name": "Alice", "age": 30}, fixtures_dir / "test-event" / "v1" / "schema.json"
+        )
+        assert result.valid is True
+        assert result.schema_id == "aethon/test-event/v1"
+
+    def test_invalid_payload_against_fixture(self, fixtures_dir: Path) -> None:
+        """Invalid data fails fixture schema validation with errors."""
+        result = validate_file(
+            {"name": "", "age": -1}, fixtures_dir / "test-event" / "v1" / "schema.json"
+        )
+        assert result.valid is False
+        assert len(result.errors) >= 1
+
+    def test_missing_field_against_fixture(self, fixtures_dir: Path) -> None:
+        """Missing required field detected."""
+        result = validate_file(
+            {"name": "Bob"}, fixtures_dir / "test-event" / "v1" / "schema.json"
+        )
+        assert result.valid is False
+        assert any("age" in e for e in result.errors)
+
+    def test_extra_field_against_fixture(self, fixtures_dir: Path) -> None:
+        """Additional properties rejected by fixture schema."""
+        result = validate_file(
+            {"name": "Eve", "age": 25, "extra": True},
+            fixtures_dir / "test-event" / "v1" / "schema.json",
+        )
+        assert result.valid is False
+
+    def test_type_mismatch_against_fixture(self, fixtures_dir: Path) -> None:
+        """Type mismatch detected by fixture schema."""
+        result = validate_file(
+            {"name": "Alice", "age": "thirty"},
+            fixtures_dir / "test-event" / "v1" / "schema.json",
+        )
+        assert result.valid is False
+        assert any("type" in e for e in result.errors)

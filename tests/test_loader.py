@@ -115,6 +115,23 @@ class TestLoadSchemaByName:
             load_schema_by_name("test-event")
 
 
+class TestLoadSchemaFixture:
+    """Tests using the on-disk fixture schema."""
+
+    def test_loads_fixture_schema(self, fixtures_dir: Path) -> None:
+        """Loads the fixture schema from tests/fixtures/."""
+        schema = load_schema(fixtures_dir / "test-event" / "v1" / "schema.json")
+        assert schema["$id"] == "aethon/test-event/v1"
+        assert schema["type"] == "object"
+        assert "name" in schema["properties"]
+
+    def test_load_by_name_from_fixtures(self, fixtures_dir: Path) -> None:
+        """load_schema_by_name resolves fixture schema correctly."""
+        schema = load_schema_by_name("test-event", schemas_dir=fixtures_dir)
+        assert schema["$id"] == "aethon/test-event/v1"
+        assert "age" in schema["required"]
+
+
 class TestClearCache:
     """clear_cache() tests."""
 
