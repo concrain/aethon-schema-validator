@@ -21,7 +21,7 @@ aethon-schema-validator = { path = "../schema-validator", editable = true }
 ## Usage
 
 ```python
-from aethon_schema_validator import validate, ValidationError
+from aethon_schema_validator import validate, ValidationResult
 
 schema = {
     "type": "object",
@@ -32,23 +32,23 @@ schema = {
     "required": ["story_id", "state"],
 }
 
-# Validates or raises ValidationError
-validate({"story_id": "DEV-042", "state": "in_progress"}, schema)
+result: ValidationResult = validate({"story_id": "DEV-042", "state": "in_progress"}, schema)
+assert result.valid
 ```
 
 ## Public API
 
 | Symbol | Type | Description |
 |--------|------|-------------|
-| `validate` | function | Validate a payload against a JSON Schema; raises `ValidationError` on failure |
-| `ValidationError` | exception | Raised when a payload does not conform to its schema |
+| `validate` | function | Validate a payload against a JSON Schema; returns `ValidationResult` |
+| `ValidationResult` | dataclass | Result with `.valid` (bool) and `.errors` (list of error strings) |
 
 ## Error handling
 
 | Scenario | Behavior |
 |----------|----------|
-| Payload conforms to schema | `validate()` returns `None` |
-| Payload violates schema | `validate()` raises `ValidationError` with path and message |
+| Payload conforms to schema | `validate()` returns `ValidationResult(valid=True, errors=[])` |
+| Payload violates schema | `validate()` returns `ValidationResult(valid=False, errors=[...])` |
 | Invalid schema | `jsonschema.SchemaError` propagates (caller bug) |
 
 ## Configuration
@@ -64,7 +64,7 @@ validate({"story_id": "DEV-042", "state": "in_progress"}, schema)
 ```mermaid
 graph TD
     A[aethon-schema-validator] -->|depends on| B[jsonschema]
-    C[aethon-chassis] -.->|future re-export| A
+    C[aethon-chassis] -->|re-exports| A
     D[service consumers] -->|via chassis or direct| A
     E[aethon-state-machine] -.->|event validation| A
 ```
