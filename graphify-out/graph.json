@@ -2225,9 +2225,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/conftest.py",
       "source_location": "L11",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_schema_validator_tests_conftest_py",
-      "target": "tests_conftest_fixtures_dir",
-      "confidence_score": 1.0
+      "target": "tests_conftest_fixtures_dir"
     },
     {
       "relation": "rationale_for",
@@ -2235,9 +2235,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/conftest.py",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_conftest_rationale_1",
-      "target": "users_concrain_aethon_infra_api_schema_validator_tests_conftest_py",
-      "confidence_score": 1.0
+      "target": "users_concrain_aethon_infra_api_schema_validator_tests_conftest_py"
     },
     {
       "relation": "rationale_for",
@@ -2275,9 +2275,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_quality_gates.py",
       "source_location": "L28",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_schema_validator_tests_test_quality_gates_py",
-      "target": "tests_test_quality_gates_testqualitygates",
-      "confidence_score": 1.0
+      "target": "tests_test_quality_gates_testqualitygates"
     },
     {
       "relation": "rationale_for",
@@ -2285,9 +2285,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_quality_gates.py",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_quality_gates_rationale_1",
-      "target": "users_concrain_aethon_infra_api_schema_validator_tests_test_quality_gates_py",
-      "confidence_score": 1.0
+      "target": "users_concrain_aethon_infra_api_schema_validator_tests_test_quality_gates_py"
     },
     {
       "relation": "method",
@@ -2385,9 +2385,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_loader.py",
       "source_location": "L19",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_schema_validator_tests_test_loader_py",
-      "target": "tests_test_loader_clear_cache",
-      "confidence_score": 1.0
+      "target": "tests_test_loader_clear_cache"
     },
     {
       "relation": "contains",
@@ -2395,9 +2395,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_loader.py",
       "source_location": "L25",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_schema_validator_tests_test_loader_py",
-      "target": "tests_test_loader_schemas_dir",
-      "confidence_score": 1.0
+      "target": "tests_test_loader_schemas_dir"
     },
     {
       "relation": "contains",
@@ -2405,9 +2405,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_loader.py",
       "source_location": "L43",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_schema_validator_tests_test_loader_py",
-      "target": "tests_test_loader_testloadschema",
-      "confidence_score": 1.0
+      "target": "tests_test_loader_testloadschema"
     },
     {
       "relation": "contains",
@@ -2415,9 +2415,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_loader.py",
       "source_location": "L83",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_schema_validator_tests_test_loader_py",
-      "target": "tests_test_loader_testloadschemabyname",
-      "confidence_score": 1.0
+      "target": "tests_test_loader_testloadschemabyname"
     },
     {
       "relation": "contains",
@@ -2425,9 +2425,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_loader.py",
       "source_location": "L118",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_schema_validator_tests_test_loader_py",
-      "target": "tests_test_loader_testloadschemafixture",
-      "confidence_score": 1.0
+      "target": "tests_test_loader_testloadschemafixture"
     },
     {
       "relation": "contains",
@@ -2435,9 +2435,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_loader.py",
       "source_location": "L135",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_schema_validator_tests_test_loader_py",
-      "target": "tests_test_loader_testclearcache",
-      "confidence_score": 1.0
+      "target": "tests_test_loader_testclearcache"
     },
     {
       "relation": "rationale_for",
@@ -2445,9 +2445,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_loader.py",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_loader_rationale_1",
-      "target": "users_concrain_aethon_infra_api_schema_validator_tests_test_loader_py",
-      "confidence_score": 1.0
+      "target": "users_concrain_aethon_infra_api_schema_validator_tests_test_loader_py"
     },
     {
       "relation": "rationale_for",
@@ -3070,9 +3070,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_smoke.py",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_schema_validator_tests_test_smoke_py",
-      "target": "tests_test_smoke_test_import",
-      "confidence_score": 1.0
+      "target": "tests_test_smoke_test_import"
     },
     {
       "relation": "contains",
@@ -3080,9 +3080,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_smoke.py",
       "source_location": "L11",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_schema_validator_tests_test_smoke_py",
-      "target": "tests_test_smoke_test_version",
-      "confidence_score": 1.0
+      "target": "tests_test_smoke_test_version"
     },
     {
       "relation": "contains",
@@ -3090,9 +3090,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_smoke.py",
       "source_location": "L17",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_schema_validator_tests_test_smoke_py",
-      "target": "tests_test_smoke_test_all_public_symbols_exported",
-      "confidence_score": 1.0
+      "target": "tests_test_smoke_test_all_public_symbols_exported"
     },
     {
       "relation": "rationale_for",
@@ -3100,9 +3100,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_smoke.py",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_smoke_rationale_1",
-      "target": "users_concrain_aethon_infra_api_schema_validator_tests_test_smoke_py",
-      "confidence_score": 1.0
+      "target": "users_concrain_aethon_infra_api_schema_validator_tests_test_smoke_py"
     },
     {
       "relation": "rationale_for",
@@ -3593,9 +3593,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_validator.py",
       "source_location": "L32",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_schema_validator_tests_test_validator_py",
-      "target": "tests_test_validator_clear_cache",
-      "confidence_score": 1.0
+      "target": "tests_test_validator_clear_cache"
     },
     {
       "relation": "contains",
@@ -3603,9 +3603,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_validator.py",
       "source_location": "L38",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_schema_validator_tests_test_validator_py",
-      "target": "tests_test_validator_schema_file",
-      "confidence_score": 1.0
+      "target": "tests_test_validator_schema_file"
     },
     {
       "relation": "contains",
@@ -3613,9 +3613,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_validator.py",
       "source_location": "L46",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_schema_validator_tests_test_validator_py",
-      "target": "tests_test_validator_schemas_dir",
-      "confidence_score": 1.0
+      "target": "tests_test_validator_schemas_dir"
     },
     {
       "relation": "contains",
@@ -3623,9 +3623,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_validator.py",
       "source_location": "L54",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_schema_validator_tests_test_validator_py",
-      "target": "tests_test_validator_testvalidate",
-      "confidence_score": 1.0
+      "target": "tests_test_validator_testvalidate"
     },
     {
       "relation": "contains",
@@ -3633,9 +3633,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_validator.py",
       "source_location": "L114",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_schema_validator_tests_test_validator_py",
-      "target": "tests_test_validator_testvalidatefile",
-      "confidence_score": 1.0
+      "target": "tests_test_validator_testvalidatefile"
     },
     {
       "relation": "contains",
@@ -3643,9 +3643,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_validator.py",
       "source_location": "L133",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_schema_validator_tests_test_validator_py",
-      "target": "tests_test_validator_testvalidatebyname",
-      "confidence_score": 1.0
+      "target": "tests_test_validator_testvalidatebyname"
     },
     {
       "relation": "contains",
@@ -3653,9 +3653,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_validator.py",
       "source_location": "L162",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_schema_validator_tests_test_validator_py",
-      "target": "tests_test_validator_testvalidatefixtureschema",
-      "confidence_score": 1.0
+      "target": "tests_test_validator_testvalidatefixtureschema"
     },
     {
       "relation": "rationale_for",
@@ -3663,9 +3663,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_validator.py",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_validator_rationale_1",
-      "target": "users_concrain_aethon_infra_api_schema_validator_tests_test_validator_py",
-      "confidence_score": 1.0
+      "target": "users_concrain_aethon_infra_api_schema_validator_tests_test_validator_py"
     },
     {
       "relation": "rationale_for",
@@ -4453,9 +4453,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_models.py",
       "source_location": "L14",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_schema_validator_tests_test_models_py",
-      "target": "tests_test_models_testvalidationresult",
-      "confidence_score": 1.0
+      "target": "tests_test_models_testvalidationresult"
     },
     {
       "relation": "contains",
@@ -4463,9 +4463,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_models.py",
       "source_location": "L49",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_schema_validator_tests_test_models_py",
-      "target": "tests_test_models_testschemanotfounderror",
-      "confidence_score": 1.0
+      "target": "tests_test_models_testschemanotfounderror"
     },
     {
       "relation": "contains",
@@ -4473,9 +4473,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_models.py",
       "source_location": "L68",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_schema_validator_tests_test_models_py",
-      "target": "tests_test_models_testschemaparseerror",
-      "confidence_score": 1.0
+      "target": "tests_test_models_testschemaparseerror"
     },
     {
       "relation": "rationale_for",
@@ -4483,9 +4483,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_models.py",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_models_rationale_1",
-      "target": "users_concrain_aethon_infra_api_schema_validator_tests_test_models_py",
-      "confidence_score": 1.0
+      "target": "users_concrain_aethon_infra_api_schema_validator_tests_test_models_py"
     },
     {
       "relation": "method",
@@ -4994,9 +4994,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_isolation.py",
       "source_location": "L37",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_schema_validator_tests_test_isolation_py",
-      "target": "tests_test_isolation_test_no_aethon_sibling_imports",
-      "confidence_score": 1.0
+      "target": "tests_test_isolation_test_no_aethon_sibling_imports"
     },
     {
       "relation": "contains",
@@ -5004,9 +5004,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_isolation.py",
       "source_location": "L46",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_schema_validator_tests_test_isolation_py",
-      "target": "tests_test_isolation_test_no_aethon_deps_in_pyproject",
-      "confidence_score": 1.0
+      "target": "tests_test_isolation_test_no_aethon_deps_in_pyproject"
     },
     {
       "relation": "contains",
@@ -5014,9 +5014,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_isolation.py",
       "source_location": "L59",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_schema_validator_tests_test_isolation_py",
-      "target": "tests_test_isolation_test_no_aethon_deps_in_pixi",
-      "confidence_score": 1.0
+      "target": "tests_test_isolation_test_no_aethon_deps_in_pixi"
     },
     {
       "relation": "contains",
@@ -5024,9 +5024,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_isolation.py",
       "source_location": "L71",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_schema_validator_tests_test_isolation_py",
-      "target": "tests_test_isolation_test_package_is_self_contained",
-      "confidence_score": 1.0
+      "target": "tests_test_isolation_test_package_is_self_contained"
     },
     {
       "relation": "rationale_for",
@@ -5034,9 +5034,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_isolation.py",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_isolation_rationale_1",
-      "target": "users_concrain_aethon_infra_api_schema_validator_tests_test_isolation_py",
-      "confidence_score": 1.0
+      "target": "users_concrain_aethon_infra_api_schema_validator_tests_test_isolation_py"
     },
     {
       "relation": "rationale_for",
@@ -5134,9 +5134,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/src/aethon_schema_validator/validator.py",
       "source_location": "L23",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_schema_validator_src_aethon_schema_validator_validator_py",
-      "target": "aethon_schema_validator_validator_validate",
-      "confidence_score": 1.0
+      "target": "aethon_schema_validator_validator_validate"
     },
     {
       "relation": "contains",
@@ -5144,9 +5144,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/src/aethon_schema_validator/validator.py",
       "source_location": "L53",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_schema_validator_src_aethon_schema_validator_validator_py",
-      "target": "aethon_schema_validator_validator_validate_file",
-      "confidence_score": 1.0
+      "target": "aethon_schema_validator_validator_validate_file"
     },
     {
       "relation": "contains",
@@ -5154,9 +5154,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/src/aethon_schema_validator/validator.py",
       "source_location": "L77",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_schema_validator_src_aethon_schema_validator_validator_py",
-      "target": "aethon_schema_validator_validator_validate_by_name",
-      "confidence_score": 1.0
+      "target": "aethon_schema_validator_validator_validate_by_name"
     },
     {
       "relation": "contains",
@@ -5164,9 +5164,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/src/aethon_schema_validator/validator.py",
       "source_location": "L107",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_schema_validator_src_aethon_schema_validator_validator_py",
-      "target": "aethon_schema_validator_validator_format_error",
-      "confidence_score": 1.0
+      "target": "aethon_schema_validator_validator_format_error"
     },
     {
       "relation": "rationale_for",
@@ -5174,9 +5174,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/src/aethon_schema_validator/validator.py",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "aethon_schema_validator_validator_rationale_1",
-      "target": "users_concrain_aethon_infra_api_schema_validator_src_aethon_schema_validator_validator_py",
-      "confidence_score": 1.0
+      "target": "users_concrain_aethon_infra_api_schema_validator_src_aethon_schema_validator_validator_py"
     },
     {
       "relation": "calls",
@@ -5340,9 +5340,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/src/aethon_schema_validator/models.py",
       "source_location": "L15",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_schema_validator_src_aethon_schema_validator_models_py",
-      "target": "aethon_schema_validator_models_validationresult",
-      "confidence_score": 1.0
+      "target": "aethon_schema_validator_models_validationresult"
     },
     {
       "relation": "contains",
@@ -5350,9 +5350,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/src/aethon_schema_validator/models.py",
       "source_location": "L31",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_schema_validator_src_aethon_schema_validator_models_py",
-      "target": "aethon_schema_validator_models_schemanotfounderror",
-      "confidence_score": 1.0
+      "target": "aethon_schema_validator_models_schemanotfounderror"
     },
     {
       "relation": "contains",
@@ -5360,9 +5360,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/src/aethon_schema_validator/models.py",
       "source_location": "L46",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_schema_validator_src_aethon_schema_validator_models_py",
-      "target": "aethon_schema_validator_models_schemaparseerror",
-      "confidence_score": 1.0
+      "target": "aethon_schema_validator_models_schemaparseerror"
     },
     {
       "relation": "rationale_for",
@@ -5370,9 +5370,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/src/aethon_schema_validator/models.py",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "aethon_schema_validator_models_rationale_1",
-      "target": "users_concrain_aethon_infra_api_schema_validator_src_aethon_schema_validator_models_py",
-      "confidence_score": 1.0
+      "target": "users_concrain_aethon_infra_api_schema_validator_src_aethon_schema_validator_models_py"
     },
     {
       "relation": "rationale_for",
@@ -5534,9 +5534,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/src/aethon_schema_validator/__init__.py",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "aethon_schema_validator_init_rationale_1",
-      "target": "users_concrain_aethon_infra_api_schema_validator_src_aethon_schema_validator_init_py",
-      "confidence_score": 1.0
+      "target": "users_concrain_aethon_infra_api_schema_validator_src_aethon_schema_validator_init_py"
     },
     {
       "relation": "rationale_for",
@@ -5554,9 +5554,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/src/aethon_schema_validator/loader.py",
       "source_location": "L25",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_schema_validator_src_aethon_schema_validator_loader_py",
-      "target": "aethon_schema_validator_loader_load_schema",
-      "confidence_score": 1.0
+      "target": "aethon_schema_validator_loader_load_schema"
     },
     {
       "relation": "contains",
@@ -5564,9 +5564,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/src/aethon_schema_validator/loader.py",
       "source_location": "L60",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_schema_validator_src_aethon_schema_validator_loader_py",
-      "target": "aethon_schema_validator_loader_load_schema_by_name",
-      "confidence_score": 1.0
+      "target": "aethon_schema_validator_loader_load_schema_by_name"
     },
     {
       "relation": "contains",
@@ -5574,9 +5574,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/src/aethon_schema_validator/loader.py",
       "source_location": "L89",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_schema_validator_src_aethon_schema_validator_loader_py",
-      "target": "aethon_schema_validator_loader_clear_cache",
-      "confidence_score": 1.0
+      "target": "aethon_schema_validator_loader_clear_cache"
     },
     {
       "relation": "contains",
@@ -5584,9 +5584,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/src/aethon_schema_validator/loader.py",
       "source_location": "L98",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_schema_validator_src_aethon_schema_validator_loader_py",
-      "target": "aethon_schema_validator_loader_resolve_schemas_dir",
-      "confidence_score": 1.0
+      "target": "aethon_schema_validator_loader_resolve_schemas_dir"
     },
     {
       "relation": "rationale_for",
@@ -5594,9 +5594,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/src/aethon_schema_validator/loader.py",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "aethon_schema_validator_loader_rationale_1",
-      "target": "users_concrain_aethon_infra_api_schema_validator_src_aethon_schema_validator_loader_py",
-      "confidence_score": 1.0
+      "target": "users_concrain_aethon_infra_api_schema_validator_src_aethon_schema_validator_loader_py"
     },
     {
       "relation": "calls",
@@ -5716,9 +5716,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/CHANGELOG.md",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_schema_validator_changelog_md",
-      "target": "schema_validator_changelog_changelog",
-      "confidence_score": 1.0
+      "target": "schema_validator_changelog_changelog"
     },
     {
       "relation": "contains",
