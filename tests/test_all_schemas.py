@@ -1,7 +1,7 @@
 """Contract tests — validate every schema.json across the aethon schemas tree.
 
 Discovers schema.json files under infra/schemas/ (9 schemas) and
-infra/api/schemas/ (6 schemas). For each schema, validates:
+infra/sidecar/schemas/ (6 schemas). For each schema, validates:
   1. The schema itself is valid JSON and parseable
   2. A known-good payload passes validation
   3. A known-bad payload (empty dict) fails validation (where the schema has required fields)
