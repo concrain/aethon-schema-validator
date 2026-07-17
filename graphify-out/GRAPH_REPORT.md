@@ -1,16 +1,16 @@
-# Graph Report - schema-validator  (2026-06-15)
+# Graph Report - schema-validator  (2026-07-17)
 
 ## Corpus Check
-- 15 files · ~4,459 words
+- 15 files · ~4,204 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 246 nodes · 358 edges · 15 communities (14 shown, 1 thin omitted)
-- Extraction: 77% EXTRACTED · 23% INFERRED · 0% AMBIGUOUS · INFERRED: 81 edges (avg confidence: 0.72)
+- 259 nodes · 371 edges · 15 communities (14 shown, 1 thin omitted)
+- Extraction: 78% EXTRACTED · 22% INFERRED · 0% AMBIGUOUS · INFERRED: 81 edges (avg confidence: 0.72)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `34d527e3`
+- Built from commit: `1fc4ddd2`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -44,40 +44,40 @@
 ## Surprising Connections (you probably didn't know these)
 - `_clear_cache()` --calls--> `clear_cache()`  [INFERRED]
   tests/test_all_schemas.py → /Users/concrain/aethon/infra/api/schema-validator/src/aethon_schema_validator/loader.py
-- `_clear_cache()` --calls--> `clear_cache()`  [INFERRED]
-  /Users/concrain/aethon/infra/api/schema-validator/tests/test_loader.py → /Users/concrain/aethon/infra/api/schema-validator/src/aethon_schema_validator/loader.py
 - `TestLoadSchema` --uses--> `SchemaNotFoundError`  [INFERRED]
   /Users/concrain/aethon/infra/api/schema-validator/tests/test_loader.py → /Users/concrain/aethon/infra/api/schema-validator/src/aethon_schema_validator/models.py
 - `TestLoadSchema` --uses--> `SchemaParseError`  [INFERRED]
   /Users/concrain/aethon/infra/api/schema-validator/tests/test_loader.py → /Users/concrain/aethon/infra/api/schema-validator/src/aethon_schema_validator/models.py
 - `TestLoadSchemaByName` --uses--> `SchemaNotFoundError`  [INFERRED]
   /Users/concrain/aethon/infra/api/schema-validator/tests/test_loader.py → /Users/concrain/aethon/infra/api/schema-validator/src/aethon_schema_validator/models.py
+- `TestLoadSchemaByName` --uses--> `SchemaParseError`  [INFERRED]
+  /Users/concrain/aethon/infra/api/schema-validator/tests/test_loader.py → /Users/concrain/aethon/infra/api/schema-validator/src/aethon_schema_validator/models.py
 
 ## Communities (15 total, 1 thin omitted)
 
 ### Community 0 - "Community 0"
+Cohesion: 0.06
+Nodes (33): clear_cache(), load_schema(), load_schema_by_name(), Schema loader — reads JSON Schema files from disk with caching.  Provides two en, Return the schemas directory from the explicit arg or env var.      Args:, Load a JSON Schema from *path* and return the parsed dict.      Results are cach, Resolve and load a schema by logical name and version.      The schema path is `, Discard all cached schemas.      Useful in tests or after modifying schema files (+25 more)
+
+### Community 1 - "Community 1"
 Cohesion: 0.07
 Nodes (27): Data models for schema validation results and errors.  Defines the core types re, Outcome of validating data against a JSON Schema.      Args:         valid: Whet, Raised when a schema file cannot be located on disk.      Args:         path: Th, Raised when a schema file contains invalid JSON.      Args:         path: The fi, SchemaNotFoundError, SchemaParseError, ValidationResult, FileNotFoundError (+19 more)
 
-### Community 1 - "Community 1"
+### Community 2 - "Community 2"
 Cohesion: 0.08
 Nodes (24): _format_error(), Schema validation — validate data dicts against JSON Schemas.  Three entry point, Format a single jsonschema ValidationError into a readable string.      Args:, Validate *data* against a JSON Schema dict.      Uses ``Draft202012Validator`` (, Validate *data* against a schema loaded from *schema_path*.      Combines :func:, Validate *data* against a schema resolved by name and version.      Combines :fu, validate(), validate_by_name() (+16 more)
 
-### Community 2 - "Community 2"
-Cohesion: 0.09
-Nodes (22): clear_cache(), load_schema(), load_schema_by_name(), Schema loader — reads JSON Schema files from disk with caching.  Provides two en, Return the schemas directory from the explicit arg or env var.      Args:, Load a JSON Schema from *path* and return the parsed dict.      Results are cach, Resolve and load a schema by logical name and version.      The schema path is `, Discard all cached schemas.      Useful in tests or after modifying schema files (+14 more)
-
 ### Community 3 - "Community 3"
-Cohesion: 0.08
-Nodes (22): _clear_cache(), _discover_schemas(), Contract tests — validate every schema.json across the aethon schemas tree.  Dis, Reset the loader cache before each test., Contract tests for every schema.json in the repo., The schema file contains valid JSON., load_schema() successfully loads and caches the schema., A known-good payload validates successfully. (+14 more)
-
-### Community 4 - "Community 4"
 Cohesion: 0.09
 Nodes (18): _clear_cache(), Tests for aethon_schema_validator.validator., validate_file() tests., Loads schema from file and validates., Reports errors when data does not conform., Raises SchemaNotFoundError for a non-existent file., validate_by_name() tests., Resolves schema by name and validates. (+10 more)
 
+### Community 4 - "Community 4"
+Cohesion: 0.1
+Nodes (22): _clear_cache(), _discover_schemas(), Contract tests — validate every schema.json across the aethon schemas tree.  Dis, Reset the loader cache before each test., Every schema should have a description field for documentation., Verify we discovered the expected number of schemas (15 total)., Every good payload key maps to a discovered schema., Reset the loader cache before each test. (+14 more)
+
 ### Community 5 - "Community 5"
-Cohesion: 0.16
-Nodes (11): _clear_cache(), Tests for aethon_schema_validator.loader., Tests using the on-disk fixture schema., Loads the fixture schema from tests/fixtures/., load_schema_by_name resolves fixture schema correctly., Calling clear_cache() on an empty cache is safe., Reset the loader cache before each test., Create a temporary schemas directory with one schema. (+3 more)
+Cohesion: 0.11
+Nodes (13): Contract tests for every schema.json in the repo., The schema file contains valid JSON., load_schema() successfully loads and caches the schema., A known-good payload validates successfully., A known-bad payload fails validation with at least one error., An empty dict fails when the schema has required fields., Contract tests for every schema.json in the repo., The schema file contains valid JSON. (+5 more)
 
 ### Community 6 - "Community 6"
 Cohesion: 0.15
@@ -104,19 +104,19 @@ Cohesion: 0.4
 Nodes (3): [0.1.0] — 2026-06-14, Added, Changelog
 
 ## Knowledge Gaps
-- **102 isolated node(s):** `Return the path to the tests/fixtures directory.`, `Quality checks applied to every source file.`, `No TODO/FIXME/HACK/XXX markers in production code.`, `No bare print() calls in production code.`, `Every source module has a module-level docstring.` (+97 more)
+- **115 isolated node(s):** `Return the path to the tests/fixtures directory.`, `Quality checks applied to every source file.`, `No TODO/FIXME/HACK/XXX markers in production code.`, `No bare print() calls in production code.`, `Every source module has a module-level docstring.` (+110 more)
   These have ≤1 connection - possible missing edges or undocumented components.
 - **1 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `SchemaNotFoundError` connect `Community 0` to `Community 1`, `Community 2`, `Community 4`, `Community 5`?**
-  _High betweenness centrality (0.187) - this node is a cross-community bridge._
-- **Why does `load_schema()` connect `Community 2` to `Community 0`, `Community 1`, `Community 3`, `Community 5`?**
-  _High betweenness centrality (0.155) - this node is a cross-community bridge._
-- **Why does `validate()` connect `Community 1` to `Community 0`, `Community 3`?**
-  _High betweenness centrality (0.111) - this node is a cross-community bridge._
+- **Why does `SchemaNotFoundError` connect `Community 1` to `Community 0`, `Community 2`, `Community 3`?**
+  _High betweenness centrality (0.178) - this node is a cross-community bridge._
+- **Why does `load_schema()` connect `Community 0` to `Community 1`, `Community 2`, `Community 5`?**
+  _High betweenness centrality (0.174) - this node is a cross-community bridge._
+- **Why does `validate()` connect `Community 2` to `Community 1`, `Community 5`?**
+  _High betweenness centrality (0.120) - this node is a cross-community bridge._
 - **Are the 16 inferred relationships involving `SchemaNotFoundError` (e.g. with `.test_is_file_not_found_error()` and `.test_path_attribute()`) actually correct?**
   _`SchemaNotFoundError` has 16 INFERRED edges - model-reasoned connections that need verification._
 - **Are the 11 inferred relationships involving `validate()` (e.g. with `.test_good_payload_passes()` and `.test_bad_payload_fails()`) actually correct?**

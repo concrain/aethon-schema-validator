@@ -135,7 +135,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_loader.py",
       "source_location": "L1",
       "id": "users_concrain_aethon_infra_api_schema_validator_tests_test_loader_py",
-      "community": 5,
+      "community": 0,
       "norm_label": "test_loader.py"
     },
     {
@@ -144,7 +144,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_loader.py",
       "source_location": "L19",
       "id": "tests_test_loader_clear_cache",
-      "community": 5,
+      "community": 0,
       "norm_label": "_clear_cache()"
     },
     {
@@ -153,7 +153,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_loader.py",
       "source_location": "L25",
       "id": "tests_test_loader_schemas_dir",
-      "community": 5,
+      "community": 0,
       "norm_label": "schemas_dir()"
     },
     {
@@ -162,7 +162,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_loader.py",
       "source_location": "L43",
       "id": "tests_test_loader_testloadschema",
-      "community": 2,
+      "community": 0,
       "norm_label": "testloadschema"
     },
     {
@@ -171,7 +171,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_loader.py",
       "source_location": "L46",
       "id": "tests_test_loader_testloadschema_test_loads_valid_schema",
-      "community": 2,
+      "community": 0,
       "norm_label": ".test_loads_valid_schema()"
     },
     {
@@ -180,7 +180,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_loader.py",
       "source_location": "L53",
       "id": "tests_test_loader_testloadschema_test_missing_file_raises",
-      "community": 2,
+      "community": 0,
       "norm_label": ".test_missing_file_raises()"
     },
     {
@@ -189,7 +189,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_loader.py",
       "source_location": "L58",
       "id": "tests_test_loader_testloadschema_test_invalid_json_raises",
-      "community": 2,
+      "community": 0,
       "norm_label": ".test_invalid_json_raises()"
     },
     {
@@ -198,7 +198,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_loader.py",
       "source_location": "L65",
       "id": "tests_test_loader_testloadschema_test_caching",
-      "community": 2,
+      "community": 0,
       "norm_label": ".test_caching()"
     },
     {
@@ -207,7 +207,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_loader.py",
       "source_location": "L72",
       "id": "tests_test_loader_testloadschema_test_clear_cache_forces_reload",
-      "community": 2,
+      "community": 0,
       "norm_label": ".test_clear_cache_forces_reload()"
     },
     {
@@ -216,7 +216,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_loader.py",
       "source_location": "L83",
       "id": "tests_test_loader_testloadschemabyname",
-      "community": 2,
+      "community": 0,
       "norm_label": "testloadschemabyname"
     },
     {
@@ -225,7 +225,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_loader.py",
       "source_location": "L86",
       "id": "tests_test_loader_testloadschemabyname_test_resolves_by_name_and_version",
-      "community": 2,
+      "community": 0,
       "norm_label": ".test_resolves_by_name_and_version()"
     },
     {
@@ -234,7 +234,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_loader.py",
       "source_location": "L91",
       "id": "tests_test_loader_testloadschemabyname_test_default_version_is_v1",
-      "community": 2,
+      "community": 0,
       "norm_label": ".test_default_version_is_v1()"
     },
     {
@@ -243,7 +243,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_loader.py",
       "source_location": "L96",
       "id": "tests_test_loader_testloadschemabyname_test_missing_name_raises",
-      "community": 2,
+      "community": 0,
       "norm_label": ".test_missing_name_raises()"
     },
     {
@@ -252,7 +252,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_loader.py",
       "source_location": "L101",
       "id": "tests_test_loader_testloadschemabyname_test_env_var_fallback",
-      "community": 2,
+      "community": 0,
       "norm_label": ".test_env_var_fallback()"
     },
     {
@@ -261,7 +261,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_loader.py",
       "source_location": "L109",
       "id": "tests_test_loader_testloadschemabyname_test_no_dir_no_env_raises",
-      "community": 2,
+      "community": 0,
       "norm_label": ".test_no_dir_no_env_raises()"
     },
     {
@@ -270,7 +270,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_loader.py",
       "source_location": "L118",
       "id": "tests_test_loader_testloadschemafixture",
-      "community": 5,
+      "community": 0,
       "norm_label": "testloadschemafixture"
     },
     {
@@ -279,7 +279,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_loader.py",
       "source_location": "L121",
       "id": "tests_test_loader_testloadschemafixture_test_loads_fixture_schema",
-      "community": 5,
+      "community": 0,
       "norm_label": ".test_loads_fixture_schema()"
     },
     {
@@ -288,7 +288,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_loader.py",
       "source_location": "L128",
       "id": "tests_test_loader_testloadschemafixture_test_load_by_name_from_fixtures",
-      "community": 5,
+      "community": 0,
       "norm_label": ".test_load_by_name_from_fixtures()"
     },
     {
@@ -297,7 +297,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_loader.py",
       "source_location": "L135",
       "id": "tests_test_loader_testclearcache",
-      "community": 5,
+      "community": 0,
       "norm_label": "testclearcache"
     },
     {
@@ -306,7 +306,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_loader.py",
       "source_location": "L138",
       "id": "tests_test_loader_testclearcache_test_clear_is_idempotent",
-      "community": 5,
+      "community": 0,
       "norm_label": ".test_clear_is_idempotent()"
     },
     {
@@ -315,7 +315,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_loader.py",
       "source_location": "L1",
       "id": "tests_test_loader_rationale_1",
-      "community": 5,
+      "community": 0,
       "norm_label": "tests for aethon_schema_validator.loader."
     },
     {
@@ -324,7 +324,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_loader.py",
       "source_location": "L20",
       "id": "tests_test_loader_rationale_20",
-      "community": 5,
+      "community": 0,
       "norm_label": "reset the loader cache before each test."
     },
     {
@@ -333,7 +333,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_loader.py",
       "source_location": "L26",
       "id": "tests_test_loader_rationale_26",
-      "community": 5,
+      "community": 0,
       "norm_label": "create a temporary schemas directory with one schema."
     },
     {
@@ -342,7 +342,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_loader.py",
       "source_location": "L47",
       "id": "tests_test_loader_rationale_47",
-      "community": 2,
+      "community": 0,
       "norm_label": "loads and parses a valid json schema file."
     },
     {
@@ -351,7 +351,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_loader.py",
       "source_location": "L54",
       "id": "tests_test_loader_rationale_54",
-      "community": 2,
+      "community": 0,
       "norm_label": "schemanotfounderror for a non-existent path."
     },
     {
@@ -360,7 +360,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_loader.py",
       "source_location": "L59",
       "id": "tests_test_loader_rationale_59",
-      "community": 2,
+      "community": 0,
       "norm_label": "schemaparseerror for a file with broken json."
     },
     {
@@ -369,7 +369,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_loader.py",
       "source_location": "L66",
       "id": "tests_test_loader_rationale_66",
-      "community": 2,
+      "community": 0,
       "norm_label": "second call returns the same object (cache hit)."
     },
     {
@@ -378,7 +378,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_loader.py",
       "source_location": "L73",
       "id": "tests_test_loader_rationale_73",
-      "community": 2,
+      "community": 0,
       "norm_label": "after clear_cache(), the schema is re-read from disk."
     },
     {
@@ -387,7 +387,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_loader.py",
       "source_location": "L84",
       "id": "tests_test_loader_rationale_84",
-      "community": 2,
+      "community": 0,
       "norm_label": "load_schema_by_name() tests."
     },
     {
@@ -396,7 +396,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_loader.py",
       "source_location": "L87",
       "id": "tests_test_loader_rationale_87",
-      "community": 2,
+      "community": 0,
       "norm_label": "builds <dir>/<name>/<version>/schema.json correctly."
     },
     {
@@ -405,7 +405,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_loader.py",
       "source_location": "L92",
       "id": "tests_test_loader_rationale_92",
-      "community": 2,
+      "community": 0,
       "norm_label": "omitting version defaults to 'v1'."
     },
     {
@@ -414,7 +414,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_loader.py",
       "source_location": "L97",
       "id": "tests_test_loader_rationale_97",
-      "community": 2,
+      "community": 0,
       "norm_label": "schemanotfounderror when the name subdirectory is absent."
     },
     {
@@ -423,7 +423,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_loader.py",
       "source_location": "L104",
       "id": "tests_test_loader_rationale_104",
-      "community": 2,
+      "community": 0,
       "norm_label": "falls back to aethon_schemas_dir when schemas_dir is none."
     },
     {
@@ -432,7 +432,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_loader.py",
       "source_location": "L112",
       "id": "tests_test_loader_rationale_112",
-      "community": 2,
+      "community": 0,
       "norm_label": "schemanotfounderror when neither arg nor env var is set."
     },
     {
@@ -441,7 +441,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_loader.py",
       "source_location": "L119",
       "id": "tests_test_loader_rationale_119",
-      "community": 5,
+      "community": 0,
       "norm_label": "tests using the on-disk fixture schema."
     },
     {
@@ -450,7 +450,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_loader.py",
       "source_location": "L122",
       "id": "tests_test_loader_rationale_122",
-      "community": 5,
+      "community": 0,
       "norm_label": "loads the fixture schema from tests/fixtures/."
     },
     {
@@ -459,7 +459,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_loader.py",
       "source_location": "L129",
       "id": "tests_test_loader_rationale_129",
-      "community": 5,
+      "community": 0,
       "norm_label": "load_schema_by_name resolves fixture schema correctly."
     },
     {
@@ -468,7 +468,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_loader.py",
       "source_location": "L139",
       "id": "tests_test_loader_rationale_139",
-      "community": 5,
+      "community": 0,
       "norm_label": "calling clear_cache() on an empty cache is safe."
     },
     {
@@ -558,124 +558,124 @@
       "source_file": "tests/test_all_schemas.py",
       "source_location": "L1",
       "id": "tests_test_all_schemas_py",
-      "community": 3,
+      "community": 4,
       "norm_label": "test_all_schemas.py"
     },
     {
       "label": "_discover_schemas()",
       "file_type": "code",
       "source_file": "tests/test_all_schemas.py",
-      "source_location": "L33",
+      "source_location": "L32",
       "id": "tests_test_all_schemas_discover_schemas",
-      "community": 3,
+      "community": 4,
       "norm_label": "_discover_schemas()"
     },
     {
       "label": "_schema_id()",
       "file_type": "code",
       "source_file": "tests/test_all_schemas.py",
-      "source_location": "L50",
+      "source_location": "L49",
       "id": "tests_test_all_schemas_schema_id",
-      "community": 3,
+      "community": 4,
       "norm_label": "_schema_id()"
     },
     {
       "label": "_clear_cache()",
       "file_type": "code",
       "source_file": "tests/test_all_schemas.py",
-      "source_location": "L201",
+      "source_location": "L111",
       "id": "tests_test_all_schemas_clear_cache",
-      "community": 3,
+      "community": 4,
       "norm_label": "_clear_cache()"
     },
     {
       "label": "TestSchemaContract",
       "file_type": "code",
       "source_file": "tests/test_all_schemas.py",
-      "source_location": "L211",
+      "source_location": "L121",
       "id": "tests_test_all_schemas_testschemacontract",
-      "community": 3,
+      "community": 5,
       "norm_label": "testschemacontract"
     },
     {
       "label": ".test_schema_is_valid_json()",
       "file_type": "code",
       "source_file": "tests/test_all_schemas.py",
-      "source_location": "L214",
+      "source_location": "L124",
       "id": "tests_test_all_schemas_testschemacontract_test_schema_is_valid_json",
-      "community": 3,
+      "community": 5,
       "norm_label": ".test_schema_is_valid_json()"
     },
     {
       "label": ".test_schema_loads_without_error()",
       "file_type": "code",
       "source_file": "tests/test_all_schemas.py",
-      "source_location": "L223",
+      "source_location": "L133",
       "id": "tests_test_all_schemas_testschemacontract_test_schema_loads_without_error",
-      "community": 3,
+      "community": 5,
       "norm_label": ".test_schema_loads_without_error()"
     },
     {
       "label": ".test_good_payload_passes()",
       "file_type": "code",
       "source_file": "tests/test_all_schemas.py",
-      "source_location": "L228",
+      "source_location": "L138",
       "id": "tests_test_all_schemas_testschemacontract_test_good_payload_passes",
-      "community": 3,
+      "community": 5,
       "norm_label": ".test_good_payload_passes()"
     },
     {
       "label": ".test_bad_payload_fails()",
       "file_type": "code",
       "source_file": "tests/test_all_schemas.py",
-      "source_location": "L239",
+      "source_location": "L149",
       "id": "tests_test_all_schemas_testschemacontract_test_bad_payload_fails",
-      "community": 3,
+      "community": 5,
       "norm_label": ".test_bad_payload_fails()"
     },
     {
       "label": ".test_empty_dict_reports_missing_required()",
       "file_type": "code",
       "source_file": "tests/test_all_schemas.py",
-      "source_location": "L251",
+      "source_location": "L161",
       "id": "tests_test_all_schemas_testschemacontract_test_empty_dict_reports_missing_required",
-      "community": 3,
+      "community": 5,
       "norm_label": ".test_empty_dict_reports_missing_required()"
     },
     {
       "label": "test_schema_has_description()",
       "file_type": "code",
       "source_file": "tests/test_all_schemas.py",
-      "source_location": "L267",
+      "source_location": "L177",
       "id": "tests_test_all_schemas_test_schema_has_description",
-      "community": 3,
+      "community": 4,
       "norm_label": "test_schema_has_description()"
     },
     {
       "label": "test_discovered_schema_count()",
       "file_type": "code",
       "source_file": "tests/test_all_schemas.py",
-      "source_location": "L275",
+      "source_location": "L185",
       "id": "tests_test_all_schemas_test_discovered_schema_count",
-      "community": 3,
+      "community": 4,
       "norm_label": "test_discovered_schema_count()"
     },
     {
       "label": "test_all_good_payloads_have_schemas()",
       "file_type": "code",
       "source_file": "tests/test_all_schemas.py",
-      "source_location": "L283",
+      "source_location": "L193",
       "id": "tests_test_all_schemas_test_all_good_payloads_have_schemas",
-      "community": 3,
+      "community": 4,
       "norm_label": "test_all_good_payloads_have_schemas()"
     },
     {
       "label": "test_all_bad_payloads_have_schemas()",
       "file_type": "code",
       "source_file": "tests/test_all_schemas.py",
-      "source_location": "L292",
+      "source_location": "L202",
       "id": "tests_test_all_schemas_test_all_bad_payloads_have_schemas",
-      "community": 3,
+      "community": 4,
       "norm_label": "test_all_bad_payloads_have_schemas()"
     },
     {
@@ -684,124 +684,124 @@
       "source_file": "tests/test_all_schemas.py",
       "source_location": "L1",
       "id": "tests_test_all_schemas_rationale_1",
-      "community": 3,
+      "community": 4,
       "norm_label": "contract tests \u2014 validate every schema.json across the aethon schemas tree.  dis"
     },
     {
       "label": "Find all schema.json files, excluding .pixi and pipeline-transitions.",
       "file_type": "rationale",
       "source_file": "tests/test_all_schemas.py",
-      "source_location": "L34",
-      "id": "tests_test_all_schemas_rationale_34",
-      "community": 3,
+      "source_location": "L33",
+      "id": "tests_test_all_schemas_rationale_33",
+      "community": 4,
       "norm_label": "find all schema.json files, excluding .pixi and pipeline-transitions."
     },
     {
       "label": "Generate a test ID from the schema path, e.g. 'cloud-event/v1'.",
       "file_type": "rationale",
       "source_file": "tests/test_all_schemas.py",
-      "source_location": "L51",
-      "id": "tests_test_all_schemas_rationale_51",
-      "community": 3,
+      "source_location": "L50",
+      "id": "tests_test_all_schemas_rationale_50",
+      "community": 4,
       "norm_label": "generate a test id from the schema path, e.g. 'cloud-event/v1'."
     },
     {
       "label": "Reset the loader cache before each test.",
       "file_type": "rationale",
       "source_file": "tests/test_all_schemas.py",
-      "source_location": "L202",
-      "id": "tests_test_all_schemas_rationale_202",
-      "community": 3,
+      "source_location": "L112",
+      "id": "tests_test_all_schemas_rationale_112",
+      "community": 4,
       "norm_label": "reset the loader cache before each test."
     },
     {
       "label": "Contract tests for every schema.json in the repo.",
       "file_type": "rationale",
       "source_file": "tests/test_all_schemas.py",
-      "source_location": "L212",
-      "id": "tests_test_all_schemas_rationale_212",
-      "community": 3,
+      "source_location": "L122",
+      "id": "tests_test_all_schemas_rationale_122",
+      "community": 5,
       "norm_label": "contract tests for every schema.json in the repo."
     },
     {
       "label": "The schema file contains valid JSON.",
       "file_type": "rationale",
       "source_file": "tests/test_all_schemas.py",
-      "source_location": "L215",
-      "id": "tests_test_all_schemas_rationale_215",
-      "community": 3,
+      "source_location": "L125",
+      "id": "tests_test_all_schemas_rationale_125",
+      "community": 5,
       "norm_label": "the schema file contains valid json."
     },
     {
       "label": "load_schema() successfully loads and caches the schema.",
       "file_type": "rationale",
       "source_file": "tests/test_all_schemas.py",
-      "source_location": "L224",
-      "id": "tests_test_all_schemas_rationale_224",
-      "community": 3,
+      "source_location": "L134",
+      "id": "tests_test_all_schemas_rationale_134",
+      "community": 5,
       "norm_label": "load_schema() successfully loads and caches the schema."
     },
     {
       "label": "A known-good payload validates successfully.",
       "file_type": "rationale",
       "source_file": "tests/test_all_schemas.py",
-      "source_location": "L229",
-      "id": "tests_test_all_schemas_rationale_229",
-      "community": 3,
+      "source_location": "L139",
+      "id": "tests_test_all_schemas_rationale_139",
+      "community": 5,
       "norm_label": "a known-good payload validates successfully."
     },
     {
       "label": "A known-bad payload fails validation with at least one error.",
       "file_type": "rationale",
       "source_file": "tests/test_all_schemas.py",
-      "source_location": "L240",
-      "id": "tests_test_all_schemas_rationale_240",
-      "community": 3,
+      "source_location": "L150",
+      "id": "tests_test_all_schemas_rationale_150",
+      "community": 5,
       "norm_label": "a known-bad payload fails validation with at least one error."
     },
     {
       "label": "An empty dict fails when the schema has required fields.",
       "file_type": "rationale",
       "source_file": "tests/test_all_schemas.py",
-      "source_location": "L252",
-      "id": "tests_test_all_schemas_rationale_252",
-      "community": 3,
+      "source_location": "L162",
+      "id": "tests_test_all_schemas_rationale_162",
+      "community": 5,
       "norm_label": "an empty dict fails when the schema has required fields."
     },
     {
       "label": "Every schema should have a description field for documentation.",
       "file_type": "rationale",
       "source_file": "tests/test_all_schemas.py",
-      "source_location": "L268",
-      "id": "tests_test_all_schemas_rationale_268",
-      "community": 3,
+      "source_location": "L178",
+      "id": "tests_test_all_schemas_rationale_178",
+      "community": 4,
       "norm_label": "every schema should have a description field for documentation."
     },
     {
       "label": "Verify we discovered the expected number of schemas (15 total).",
       "file_type": "rationale",
       "source_file": "tests/test_all_schemas.py",
-      "source_location": "L276",
-      "id": "tests_test_all_schemas_rationale_276",
-      "community": 3,
+      "source_location": "L186",
+      "id": "tests_test_all_schemas_rationale_186",
+      "community": 4,
       "norm_label": "verify we discovered the expected number of schemas (15 total)."
     },
     {
       "label": "Every good payload key maps to a discovered schema.",
       "file_type": "rationale",
       "source_file": "tests/test_all_schemas.py",
-      "source_location": "L284",
-      "id": "tests_test_all_schemas_rationale_284",
-      "community": 3,
+      "source_location": "L194",
+      "id": "tests_test_all_schemas_rationale_194",
+      "community": 4,
       "norm_label": "every good payload key maps to a discovered schema."
     },
     {
       "label": "Every bad payload key maps to a discovered schema.",
       "file_type": "rationale",
       "source_file": "tests/test_all_schemas.py",
-      "source_location": "L293",
-      "id": "tests_test_all_schemas_rationale_293",
-      "community": 3,
+      "source_location": "L203",
+      "id": "tests_test_all_schemas_rationale_203",
+      "community": 4,
       "norm_label": "every bad payload key maps to a discovered schema."
     },
     {
@@ -810,7 +810,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_validator.py",
       "source_location": "L1",
       "id": "users_concrain_aethon_infra_api_schema_validator_tests_test_validator_py",
-      "community": 4,
+      "community": 3,
       "norm_label": "test_validator.py"
     },
     {
@@ -819,7 +819,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_validator.py",
       "source_location": "L32",
       "id": "tests_test_validator_clear_cache",
-      "community": 4,
+      "community": 3,
       "norm_label": "_clear_cache()"
     },
     {
@@ -828,7 +828,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_validator.py",
       "source_location": "L38",
       "id": "tests_test_validator_schema_file",
-      "community": 4,
+      "community": 3,
       "norm_label": "schema_file()"
     },
     {
@@ -837,7 +837,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_validator.py",
       "source_location": "L46",
       "id": "tests_test_validator_schemas_dir",
-      "community": 4,
+      "community": 3,
       "norm_label": "schemas_dir()"
     },
     {
@@ -846,7 +846,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_validator.py",
       "source_location": "L54",
       "id": "tests_test_validator_testvalidate",
-      "community": 1,
+      "community": 2,
       "norm_label": "testvalidate"
     },
     {
@@ -855,7 +855,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_validator.py",
       "source_location": "L57",
       "id": "tests_test_validator_testvalidate_test_valid_data",
-      "community": 1,
+      "community": 2,
       "norm_label": ".test_valid_data()"
     },
     {
@@ -864,7 +864,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_validator.py",
       "source_location": "L64",
       "id": "tests_test_validator_testvalidate_test_missing_required_field",
-      "community": 1,
+      "community": 2,
       "norm_label": ".test_missing_required_field()"
     },
     {
@@ -873,7 +873,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_validator.py",
       "source_location": "L71",
       "id": "tests_test_validator_testvalidate_test_wrong_type",
-      "community": 1,
+      "community": 2,
       "norm_label": ".test_wrong_type()"
     },
     {
@@ -882,7 +882,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_validator.py",
       "source_location": "L77",
       "id": "tests_test_validator_testvalidate_test_multiple_errors",
-      "community": 1,
+      "community": 2,
       "norm_label": ".test_multiple_errors()"
     },
     {
@@ -891,7 +891,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_validator.py",
       "source_location": "L83",
       "id": "tests_test_validator_testvalidate_test_additional_properties",
-      "community": 1,
+      "community": 2,
       "norm_label": ".test_additional_properties()"
     },
     {
@@ -900,7 +900,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_validator.py",
       "source_location": "L91",
       "id": "tests_test_validator_testvalidate_test_schema_without_id",
-      "community": 1,
+      "community": 2,
       "norm_label": ".test_schema_without_id()"
     },
     {
@@ -909,7 +909,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_validator.py",
       "source_location": "L98",
       "id": "tests_test_validator_testvalidate_test_error_path_formatting",
-      "community": 1,
+      "community": 2,
       "norm_label": ".test_error_path_formatting()"
     },
     {
@@ -918,7 +918,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_validator.py",
       "source_location": "L114",
       "id": "tests_test_validator_testvalidatefile",
-      "community": 4,
+      "community": 3,
       "norm_label": "testvalidatefile"
     },
     {
@@ -927,7 +927,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_validator.py",
       "source_location": "L117",
       "id": "tests_test_validator_testvalidatefile_test_valid_data",
-      "community": 4,
+      "community": 3,
       "norm_label": ".test_valid_data()"
     },
     {
@@ -936,7 +936,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_validator.py",
       "source_location": "L122",
       "id": "tests_test_validator_testvalidatefile_test_invalid_data",
-      "community": 4,
+      "community": 3,
       "norm_label": ".test_invalid_data()"
     },
     {
@@ -945,7 +945,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_validator.py",
       "source_location": "L127",
       "id": "tests_test_validator_testvalidatefile_test_missing_schema_file",
-      "community": 4,
+      "community": 3,
       "norm_label": ".test_missing_schema_file()"
     },
     {
@@ -954,7 +954,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_validator.py",
       "source_location": "L133",
       "id": "tests_test_validator_testvalidatebyname",
-      "community": 4,
+      "community": 3,
       "norm_label": "testvalidatebyname"
     },
     {
@@ -963,7 +963,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_validator.py",
       "source_location": "L136",
       "id": "tests_test_validator_testvalidatebyname_test_valid_data",
-      "community": 4,
+      "community": 3,
       "norm_label": ".test_valid_data()"
     },
     {
@@ -972,7 +972,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_validator.py",
       "source_location": "L143",
       "id": "tests_test_validator_testvalidatebyname_test_invalid_data",
-      "community": 4,
+      "community": 3,
       "norm_label": ".test_invalid_data()"
     },
     {
@@ -981,7 +981,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_validator.py",
       "source_location": "L148",
       "id": "tests_test_validator_testvalidatebyname_test_missing_schema_name",
-      "community": 4,
+      "community": 3,
       "norm_label": ".test_missing_schema_name()"
     },
     {
@@ -990,7 +990,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_validator.py",
       "source_location": "L153",
       "id": "tests_test_validator_testvalidatebyname_test_env_var_fallback",
-      "community": 4,
+      "community": 3,
       "norm_label": ".test_env_var_fallback()"
     },
     {
@@ -999,7 +999,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_validator.py",
       "source_location": "L162",
       "id": "tests_test_validator_testvalidatefixtureschema",
-      "community": 1,
+      "community": 2,
       "norm_label": "testvalidatefixtureschema"
     },
     {
@@ -1008,7 +1008,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_validator.py",
       "source_location": "L165",
       "id": "tests_test_validator_testvalidatefixtureschema_test_valid_payload_against_fixture",
-      "community": 1,
+      "community": 2,
       "norm_label": ".test_valid_payload_against_fixture()"
     },
     {
@@ -1017,7 +1017,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_validator.py",
       "source_location": "L173",
       "id": "tests_test_validator_testvalidatefixtureschema_test_invalid_payload_against_fixture",
-      "community": 1,
+      "community": 2,
       "norm_label": ".test_invalid_payload_against_fixture()"
     },
     {
@@ -1026,7 +1026,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_validator.py",
       "source_location": "L181",
       "id": "tests_test_validator_testvalidatefixtureschema_test_missing_field_against_fixture",
-      "community": 1,
+      "community": 2,
       "norm_label": ".test_missing_field_against_fixture()"
     },
     {
@@ -1035,7 +1035,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_validator.py",
       "source_location": "L189",
       "id": "tests_test_validator_testvalidatefixtureschema_test_extra_field_against_fixture",
-      "community": 1,
+      "community": 2,
       "norm_label": ".test_extra_field_against_fixture()"
     },
     {
@@ -1044,7 +1044,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_validator.py",
       "source_location": "L197",
       "id": "tests_test_validator_testvalidatefixtureschema_test_type_mismatch_against_fixture",
-      "community": 1,
+      "community": 2,
       "norm_label": ".test_type_mismatch_against_fixture()"
     },
     {
@@ -1053,7 +1053,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_validator.py",
       "source_location": "L1",
       "id": "tests_test_validator_rationale_1",
-      "community": 4,
+      "community": 3,
       "norm_label": "tests for aethon_schema_validator.validator."
     },
     {
@@ -1062,7 +1062,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_validator.py",
       "source_location": "L33",
       "id": "tests_test_validator_rationale_33",
-      "community": 4,
+      "community": 3,
       "norm_label": "reset the loader cache before each test."
     },
     {
@@ -1071,7 +1071,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_validator.py",
       "source_location": "L39",
       "id": "tests_test_validator_rationale_39",
-      "community": 4,
+      "community": 3,
       "norm_label": "write simple_schema to a temp file and return the path."
     },
     {
@@ -1080,7 +1080,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_validator.py",
       "source_location": "L47",
       "id": "tests_test_validator_rationale_47",
-      "community": 4,
+      "community": 3,
       "norm_label": "create a named schema tree and return the root."
     },
     {
@@ -1089,7 +1089,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_validator.py",
       "source_location": "L58",
       "id": "tests_test_validator_rationale_58",
-      "community": 1,
+      "community": 2,
       "norm_label": "returns valid=true for conforming data."
     },
     {
@@ -1098,7 +1098,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_validator.py",
       "source_location": "L65",
       "id": "tests_test_validator_rationale_65",
-      "community": 1,
+      "community": 2,
       "norm_label": "reports missing required fields."
     },
     {
@@ -1107,7 +1107,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_validator.py",
       "source_location": "L72",
       "id": "tests_test_validator_rationale_72",
-      "community": 1,
+      "community": 2,
       "norm_label": "reports type mismatches."
     },
     {
@@ -1116,7 +1116,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_validator.py",
       "source_location": "L78",
       "id": "tests_test_validator_rationale_78",
-      "community": 1,
+      "community": 2,
       "norm_label": "collects all errors, not just the first."
     },
     {
@@ -1125,7 +1125,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_validator.py",
       "source_location": "L84",
       "id": "tests_test_validator_rationale_84",
-      "community": 1,
+      "community": 2,
       "norm_label": "reports unexpected properties when additionalproperties=false."
     },
     {
@@ -1134,7 +1134,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_validator.py",
       "source_location": "L92",
       "id": "tests_test_validator_rationale_92",
-      "community": 1,
+      "community": 2,
       "norm_label": "schema_id is none when schema has no $id."
     },
     {
@@ -1143,7 +1143,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_validator.py",
       "source_location": "L99",
       "id": "tests_test_validator_rationale_99",
-      "community": 1,
+      "community": 2,
       "norm_label": "nested errors include the json path."
     },
     {
@@ -1152,7 +1152,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_validator.py",
       "source_location": "L115",
       "id": "tests_test_validator_rationale_115",
-      "community": 4,
+      "community": 3,
       "norm_label": "validate_file() tests."
     },
     {
@@ -1161,7 +1161,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_validator.py",
       "source_location": "L118",
       "id": "tests_test_validator_rationale_118",
-      "community": 4,
+      "community": 3,
       "norm_label": "loads schema from file and validates."
     },
     {
@@ -1170,7 +1170,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_validator.py",
       "source_location": "L123",
       "id": "tests_test_validator_rationale_123",
-      "community": 4,
+      "community": 3,
       "norm_label": "reports errors when data does not conform."
     },
     {
@@ -1179,7 +1179,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_validator.py",
       "source_location": "L128",
       "id": "tests_test_validator_rationale_128",
-      "community": 4,
+      "community": 3,
       "norm_label": "raises schemanotfounderror for a non-existent file."
     },
     {
@@ -1188,7 +1188,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_validator.py",
       "source_location": "L134",
       "id": "tests_test_validator_rationale_134",
-      "community": 4,
+      "community": 3,
       "norm_label": "validate_by_name() tests."
     },
     {
@@ -1197,7 +1197,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_validator.py",
       "source_location": "L137",
       "id": "tests_test_validator_rationale_137",
-      "community": 4,
+      "community": 3,
       "norm_label": "resolves schema by name and validates."
     },
     {
@@ -1206,7 +1206,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_validator.py",
       "source_location": "L144",
       "id": "tests_test_validator_rationale_144",
-      "community": 4,
+      "community": 3,
       "norm_label": "reports errors via named schema resolution."
     },
     {
@@ -1215,7 +1215,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_validator.py",
       "source_location": "L149",
       "id": "tests_test_validator_rationale_149",
-      "community": 4,
+      "community": 3,
       "norm_label": "raises schemanotfounderror for unknown name."
     },
     {
@@ -1224,7 +1224,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_validator.py",
       "source_location": "L156",
       "id": "tests_test_validator_rationale_156",
-      "community": 4,
+      "community": 3,
       "norm_label": "resolves schemas_dir from aethon_schemas_dir env var."
     },
     {
@@ -1233,7 +1233,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_validator.py",
       "source_location": "L163",
       "id": "tests_test_validator_rationale_163",
-      "community": 1,
+      "community": 2,
       "norm_label": "tests using the on-disk fixture schema."
     },
     {
@@ -1242,7 +1242,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_validator.py",
       "source_location": "L166",
       "id": "tests_test_validator_rationale_166",
-      "community": 1,
+      "community": 2,
       "norm_label": "valid data passes fixture schema validation."
     },
     {
@@ -1251,7 +1251,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_validator.py",
       "source_location": "L174",
       "id": "tests_test_validator_rationale_174",
-      "community": 1,
+      "community": 2,
       "norm_label": "invalid data fails fixture schema validation with errors."
     },
     {
@@ -1260,7 +1260,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_validator.py",
       "source_location": "L182",
       "id": "tests_test_validator_rationale_182",
-      "community": 1,
+      "community": 2,
       "norm_label": "missing required field detected."
     },
     {
@@ -1269,7 +1269,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_validator.py",
       "source_location": "L190",
       "id": "tests_test_validator_rationale_190",
-      "community": 1,
+      "community": 2,
       "norm_label": "additional properties rejected by fixture schema."
     },
     {
@@ -1278,7 +1278,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_validator.py",
       "source_location": "L198",
       "id": "tests_test_validator_rationale_198",
-      "community": 1,
+      "community": 2,
       "norm_label": "type mismatch detected by fixture schema."
     },
     {
@@ -1287,7 +1287,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_models.py",
       "source_location": "L1",
       "id": "users_concrain_aethon_infra_api_schema_validator_tests_test_models_py",
-      "community": 0,
+      "community": 1,
       "norm_label": "test_models.py"
     },
     {
@@ -1296,7 +1296,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_models.py",
       "source_location": "L14",
       "id": "tests_test_models_testvalidationresult",
-      "community": 0,
+      "community": 1,
       "norm_label": "testvalidationresult"
     },
     {
@@ -1305,7 +1305,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_models.py",
       "source_location": "L17",
       "id": "tests_test_models_testvalidationresult_test_valid_result_defaults",
-      "community": 0,
+      "community": 1,
       "norm_label": ".test_valid_result_defaults()"
     },
     {
@@ -1314,7 +1314,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_models.py",
       "source_location": "L24",
       "id": "tests_test_models_testvalidationresult_test_invalid_result_with_errors",
-      "community": 0,
+      "community": 1,
       "norm_label": ".test_invalid_result_with_errors()"
     },
     {
@@ -1323,7 +1323,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_models.py",
       "source_location": "L31",
       "id": "tests_test_models_testvalidationresult_test_schema_id_preserved",
-      "community": 0,
+      "community": 1,
       "norm_label": ".test_schema_id_preserved()"
     },
     {
@@ -1332,7 +1332,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_models.py",
       "source_location": "L36",
       "id": "tests_test_models_testvalidationresult_test_frozen",
-      "community": 0,
+      "community": 1,
       "norm_label": ".test_frozen()"
     },
     {
@@ -1341,7 +1341,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_models.py",
       "source_location": "L42",
       "id": "tests_test_models_testvalidationresult_test_equality",
-      "community": 0,
+      "community": 1,
       "norm_label": ".test_equality()"
     },
     {
@@ -1350,7 +1350,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_models.py",
       "source_location": "L49",
       "id": "tests_test_models_testschemanotfounderror",
-      "community": 0,
+      "community": 1,
       "norm_label": "testschemanotfounderror"
     },
     {
@@ -1359,7 +1359,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_models.py",
       "source_location": "L52",
       "id": "tests_test_models_testschemanotfounderror_test_is_file_not_found_error",
-      "community": 0,
+      "community": 1,
       "norm_label": ".test_is_file_not_found_error()"
     },
     {
@@ -1368,7 +1368,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_models.py",
       "source_location": "L57",
       "id": "tests_test_models_testschemanotfounderror_test_path_attribute",
-      "community": 0,
+      "community": 1,
       "norm_label": ".test_path_attribute()"
     },
     {
@@ -1377,7 +1377,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_models.py",
       "source_location": "L62",
       "id": "tests_test_models_testschemanotfounderror_test_message",
-      "community": 0,
+      "community": 1,
       "norm_label": ".test_message()"
     },
     {
@@ -1386,7 +1386,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_models.py",
       "source_location": "L68",
       "id": "tests_test_models_testschemaparseerror",
-      "community": 0,
+      "community": 1,
       "norm_label": "testschemaparseerror"
     },
     {
@@ -1395,7 +1395,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_models.py",
       "source_location": "L71",
       "id": "tests_test_models_testschemaparseerror_test_is_value_error",
-      "community": 0,
+      "community": 1,
       "norm_label": ".test_is_value_error()"
     },
     {
@@ -1404,7 +1404,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_models.py",
       "source_location": "L76",
       "id": "tests_test_models_testschemaparseerror_test_path_attribute",
-      "community": 0,
+      "community": 1,
       "norm_label": ".test_path_attribute()"
     },
     {
@@ -1413,7 +1413,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_models.py",
       "source_location": "L81",
       "id": "tests_test_models_testschemaparseerror_test_message_includes_path_and_cause",
-      "community": 0,
+      "community": 1,
       "norm_label": ".test_message_includes_path_and_cause()"
     },
     {
@@ -1422,7 +1422,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_models.py",
       "source_location": "L1",
       "id": "tests_test_models_rationale_1",
-      "community": 0,
+      "community": 1,
       "norm_label": "tests for aethon_schema_validator.models."
     },
     {
@@ -1431,7 +1431,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_models.py",
       "source_location": "L15",
       "id": "tests_test_models_rationale_15",
-      "community": 0,
+      "community": 1,
       "norm_label": "validationresult dataclass behaviour."
     },
     {
@@ -1440,7 +1440,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_models.py",
       "source_location": "L18",
       "id": "tests_test_models_rationale_18",
-      "community": 0,
+      "community": 1,
       "norm_label": "a valid result has empty errors and no schema_id."
     },
     {
@@ -1449,7 +1449,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_models.py",
       "source_location": "L25",
       "id": "tests_test_models_rationale_25",
-      "community": 0,
+      "community": 1,
       "norm_label": "an invalid result carries error messages."
     },
     {
@@ -1458,7 +1458,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_models.py",
       "source_location": "L32",
       "id": "tests_test_models_rationale_32",
-      "community": 0,
+      "community": 1,
       "norm_label": "schema_id is stored when provided."
     },
     {
@@ -1467,7 +1467,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_models.py",
       "source_location": "L37",
       "id": "tests_test_models_rationale_37",
-      "community": 0,
+      "community": 1,
       "norm_label": "validationresult is immutable."
     },
     {
@@ -1476,7 +1476,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_models.py",
       "source_location": "L43",
       "id": "tests_test_models_rationale_43",
-      "community": 0,
+      "community": 1,
       "norm_label": "two results with the same fields are equal (dataclass default)."
     },
     {
@@ -1485,7 +1485,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_models.py",
       "source_location": "L50",
       "id": "tests_test_models_rationale_50",
-      "community": 0,
+      "community": 1,
       "norm_label": "schemanotfounderror behaviour."
     },
     {
@@ -1494,7 +1494,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_models.py",
       "source_location": "L53",
       "id": "tests_test_models_rationale_53",
-      "community": 0,
+      "community": 1,
       "norm_label": "subclasses filenotfounderror for except-clause compatibility."
     },
     {
@@ -1503,7 +1503,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_models.py",
       "source_location": "L58",
       "id": "tests_test_models_rationale_58",
-      "community": 0,
+      "community": 1,
       "norm_label": "stores the attempted path."
     },
     {
@@ -1512,7 +1512,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_models.py",
       "source_location": "L63",
       "id": "tests_test_models_rationale_63",
-      "community": 0,
+      "community": 1,
       "norm_label": "human-readable message includes the path."
     },
     {
@@ -1521,7 +1521,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_models.py",
       "source_location": "L69",
       "id": "tests_test_models_rationale_69",
-      "community": 0,
+      "community": 1,
       "norm_label": "schemaparseerror behaviour."
     },
     {
@@ -1530,7 +1530,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_models.py",
       "source_location": "L72",
       "id": "tests_test_models_rationale_72",
-      "community": 0,
+      "community": 1,
       "norm_label": "subclasses valueerror."
     },
     {
@@ -1539,7 +1539,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_models.py",
       "source_location": "L77",
       "id": "tests_test_models_rationale_77",
-      "community": 0,
+      "community": 1,
       "norm_label": "stores the schema path."
     },
     {
@@ -1548,7 +1548,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/tests/test_models.py",
       "source_location": "L82",
       "id": "tests_test_models_rationale_82",
-      "community": 0,
+      "community": 1,
       "norm_label": "human-readable message includes both path and cause."
     },
     {
@@ -1647,7 +1647,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/src/aethon_schema_validator/validator.py",
       "source_location": "L1",
       "id": "users_concrain_aethon_infra_api_schema_validator_src_aethon_schema_validator_validator_py",
-      "community": 1,
+      "community": 2,
       "norm_label": "validator.py"
     },
     {
@@ -1656,7 +1656,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/src/aethon_schema_validator/validator.py",
       "source_location": "L23",
       "id": "aethon_schema_validator_validator_validate",
-      "community": 1,
+      "community": 2,
       "norm_label": "validate()"
     },
     {
@@ -1665,7 +1665,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/src/aethon_schema_validator/validator.py",
       "source_location": "L53",
       "id": "aethon_schema_validator_validator_validate_file",
-      "community": 1,
+      "community": 2,
       "norm_label": "validate_file()"
     },
     {
@@ -1674,7 +1674,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/src/aethon_schema_validator/validator.py",
       "source_location": "L77",
       "id": "aethon_schema_validator_validator_validate_by_name",
-      "community": 1,
+      "community": 2,
       "norm_label": "validate_by_name()"
     },
     {
@@ -1683,7 +1683,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/src/aethon_schema_validator/validator.py",
       "source_location": "L107",
       "id": "aethon_schema_validator_validator_format_error",
-      "community": 1,
+      "community": 2,
       "norm_label": "_format_error()"
     },
     {
@@ -1692,7 +1692,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/src/aethon_schema_validator/validator.py",
       "source_location": "L1",
       "id": "aethon_schema_validator_validator_rationale_1",
-      "community": 1,
+      "community": 2,
       "norm_label": "schema validation \u2014 validate data dicts against json schemas.  three entry point"
     },
     {
@@ -1701,7 +1701,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/src/aethon_schema_validator/validator.py",
       "source_location": "L24",
       "id": "aethon_schema_validator_validator_rationale_24",
-      "community": 1,
+      "community": 2,
       "norm_label": "validate *data* against a json schema dict.      uses ``draft202012validator`` ("
     },
     {
@@ -1710,7 +1710,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/src/aethon_schema_validator/validator.py",
       "source_location": "L57",
       "id": "aethon_schema_validator_validator_rationale_57",
-      "community": 1,
+      "community": 2,
       "norm_label": "validate *data* against a schema loaded from *schema_path*.      combines :func:"
     },
     {
@@ -1719,7 +1719,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/src/aethon_schema_validator/validator.py",
       "source_location": "L83",
       "id": "aethon_schema_validator_validator_rationale_83",
-      "community": 1,
+      "community": 2,
       "norm_label": "validate *data* against a schema resolved by name and version.      combines :fu"
     },
     {
@@ -1728,7 +1728,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/src/aethon_schema_validator/validator.py",
       "source_location": "L108",
       "id": "aethon_schema_validator_validator_rationale_108",
-      "community": 1,
+      "community": 2,
       "norm_label": "format a single jsonschema validationerror into a readable string.      args:"
     },
     {
@@ -1737,7 +1737,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/src/aethon_schema_validator/models.py",
       "source_location": "L1",
       "id": "users_concrain_aethon_infra_api_schema_validator_src_aethon_schema_validator_models_py",
-      "community": 0,
+      "community": 1,
       "norm_label": "models.py"
     },
     {
@@ -1746,7 +1746,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/src/aethon_schema_validator/models.py",
       "source_location": "L15",
       "id": "aethon_schema_validator_models_validationresult",
-      "community": 0,
+      "community": 1,
       "norm_label": "validationresult"
     },
     {
@@ -1755,7 +1755,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/src/aethon_schema_validator/models.py",
       "source_location": "L31",
       "id": "aethon_schema_validator_models_schemanotfounderror",
-      "community": 0,
+      "community": 1,
       "norm_label": "schemanotfounderror"
     },
     {
@@ -1764,7 +1764,7 @@
       "source_file": "",
       "source_location": "",
       "id": "filenotfounderror",
-      "community": 0,
+      "community": 1,
       "norm_label": "filenotfounderror"
     },
     {
@@ -1773,7 +1773,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/src/aethon_schema_validator/models.py",
       "source_location": "L41",
       "id": "aethon_schema_validator_models_schemanotfounderror_init",
-      "community": 0,
+      "community": 1,
       "norm_label": ".__init__()"
     },
     {
@@ -1782,7 +1782,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/src/aethon_schema_validator/models.py",
       "source_location": "L46",
       "id": "aethon_schema_validator_models_schemaparseerror",
-      "community": 0,
+      "community": 1,
       "norm_label": "schemaparseerror"
     },
     {
@@ -1791,7 +1791,7 @@
       "source_file": "",
       "source_location": "",
       "id": "valueerror",
-      "community": 0,
+      "community": 1,
       "norm_label": "valueerror"
     },
     {
@@ -1800,7 +1800,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/src/aethon_schema_validator/models.py",
       "source_location": "L57",
       "id": "aethon_schema_validator_models_schemaparseerror_init",
-      "community": 0,
+      "community": 1,
       "norm_label": ".__init__()"
     },
     {
@@ -1809,7 +1809,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/src/aethon_schema_validator/models.py",
       "source_location": "L1",
       "id": "aethon_schema_validator_models_rationale_1",
-      "community": 0,
+      "community": 1,
       "norm_label": "data models for schema validation results and errors.  defines the core types re"
     },
     {
@@ -1818,7 +1818,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/src/aethon_schema_validator/models.py",
       "source_location": "L16",
       "id": "aethon_schema_validator_models_rationale_16",
-      "community": 0,
+      "community": 1,
       "norm_label": "outcome of validating data against a json schema.      args:         valid: whet"
     },
     {
@@ -1827,7 +1827,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/src/aethon_schema_validator/models.py",
       "source_location": "L32",
       "id": "aethon_schema_validator_models_rationale_32",
-      "community": 0,
+      "community": 1,
       "norm_label": "raised when a schema file cannot be located on disk.      args:         path: th"
     },
     {
@@ -1836,7 +1836,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/src/aethon_schema_validator/models.py",
       "source_location": "L47",
       "id": "aethon_schema_validator_models_rationale_47",
-      "community": 0,
+      "community": 1,
       "norm_label": "raised when a schema file contains invalid json.      args:         path: the fi"
     },
     {
@@ -1863,7 +1863,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/src/aethon_schema_validator/loader.py",
       "source_location": "L1",
       "id": "users_concrain_aethon_infra_api_schema_validator_src_aethon_schema_validator_loader_py",
-      "community": 2,
+      "community": 0,
       "norm_label": "loader.py"
     },
     {
@@ -1872,7 +1872,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/src/aethon_schema_validator/loader.py",
       "source_location": "L25",
       "id": "aethon_schema_validator_loader_load_schema",
-      "community": 2,
+      "community": 0,
       "norm_label": "load_schema()"
     },
     {
@@ -1881,7 +1881,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/src/aethon_schema_validator/loader.py",
       "source_location": "L60",
       "id": "aethon_schema_validator_loader_load_schema_by_name",
-      "community": 2,
+      "community": 0,
       "norm_label": "load_schema_by_name()"
     },
     {
@@ -1890,7 +1890,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/src/aethon_schema_validator/loader.py",
       "source_location": "L89",
       "id": "aethon_schema_validator_loader_clear_cache",
-      "community": 2,
+      "community": 0,
       "norm_label": "clear_cache()"
     },
     {
@@ -1899,7 +1899,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/src/aethon_schema_validator/loader.py",
       "source_location": "L98",
       "id": "aethon_schema_validator_loader_resolve_schemas_dir",
-      "community": 2,
+      "community": 0,
       "norm_label": "_resolve_schemas_dir()"
     },
     {
@@ -1908,7 +1908,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/src/aethon_schema_validator/loader.py",
       "source_location": "L1",
       "id": "aethon_schema_validator_loader_rationale_1",
-      "community": 2,
+      "community": 0,
       "norm_label": "schema loader \u2014 reads json schema files from disk with caching.  provides two en"
     },
     {
@@ -1917,7 +1917,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/src/aethon_schema_validator/loader.py",
       "source_location": "L26",
       "id": "aethon_schema_validator_loader_rationale_26",
-      "community": 2,
+      "community": 0,
       "norm_label": "load a json schema from *path* and return the parsed dict.      results are cach"
     },
     {
@@ -1926,7 +1926,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/src/aethon_schema_validator/loader.py",
       "source_location": "L65",
       "id": "aethon_schema_validator_loader_rationale_65",
-      "community": 2,
+      "community": 0,
       "norm_label": "resolve and load a schema by logical name and version.      the schema path is `"
     },
     {
@@ -1935,7 +1935,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/src/aethon_schema_validator/loader.py",
       "source_location": "L90",
       "id": "aethon_schema_validator_loader_rationale_90",
-      "community": 2,
+      "community": 0,
       "norm_label": "discard all cached schemas.      useful in tests or after modifying schema files"
     },
     {
@@ -1944,7 +1944,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/schema-validator/src/aethon_schema_validator/loader.py",
       "source_location": "L101",
       "id": "aethon_schema_validator_loader_rationale_101",
-      "community": 2,
+      "community": 0,
       "norm_label": "return the schemas directory from the explicit arg or env var.      args:"
     },
     {
@@ -2101,6 +2101,123 @@
       "norm_label": "references"
     },
     {
+      "label": "Find all schema.json files, excluding .pixi and pipeline-transitions.",
+      "file_type": "rationale",
+      "source_file": "tests/test_all_schemas.py",
+      "source_location": "L34",
+      "community": 4,
+      "norm_label": "find all schema.json files, excluding .pixi and pipeline-transitions.",
+      "id": "tests_test_all_schemas_rationale_34"
+    },
+    {
+      "label": "Generate a test ID from the schema path, e.g. 'cloud-event/v1'.",
+      "file_type": "rationale",
+      "source_file": "tests/test_all_schemas.py",
+      "source_location": "L51",
+      "community": 4,
+      "norm_label": "generate a test id from the schema path, e.g. 'cloud-event/v1'.",
+      "id": "tests_test_all_schemas_rationale_51"
+    },
+    {
+      "label": "Reset the loader cache before each test.",
+      "file_type": "rationale",
+      "source_file": "tests/test_all_schemas.py",
+      "source_location": "L202",
+      "community": 4,
+      "norm_label": "reset the loader cache before each test.",
+      "id": "tests_test_all_schemas_rationale_202"
+    },
+    {
+      "label": "Contract tests for every schema.json in the repo.",
+      "file_type": "rationale",
+      "source_file": "tests/test_all_schemas.py",
+      "source_location": "L212",
+      "community": 5,
+      "norm_label": "contract tests for every schema.json in the repo.",
+      "id": "tests_test_all_schemas_rationale_212"
+    },
+    {
+      "label": "The schema file contains valid JSON.",
+      "file_type": "rationale",
+      "source_file": "tests/test_all_schemas.py",
+      "source_location": "L215",
+      "community": 5,
+      "norm_label": "the schema file contains valid json.",
+      "id": "tests_test_all_schemas_rationale_215"
+    },
+    {
+      "label": "load_schema() successfully loads and caches the schema.",
+      "file_type": "rationale",
+      "source_file": "tests/test_all_schemas.py",
+      "source_location": "L224",
+      "community": 5,
+      "norm_label": "load_schema() successfully loads and caches the schema.",
+      "id": "tests_test_all_schemas_rationale_224"
+    },
+    {
+      "label": "A known-good payload validates successfully.",
+      "file_type": "rationale",
+      "source_file": "tests/test_all_schemas.py",
+      "source_location": "L229",
+      "community": 5,
+      "norm_label": "a known-good payload validates successfully.",
+      "id": "tests_test_all_schemas_rationale_229"
+    },
+    {
+      "label": "A known-bad payload fails validation with at least one error.",
+      "file_type": "rationale",
+      "source_file": "tests/test_all_schemas.py",
+      "source_location": "L240",
+      "community": 5,
+      "norm_label": "a known-bad payload fails validation with at least one error.",
+      "id": "tests_test_all_schemas_rationale_240"
+    },
+    {
+      "label": "An empty dict fails when the schema has required fields.",
+      "file_type": "rationale",
+      "source_file": "tests/test_all_schemas.py",
+      "source_location": "L252",
+      "community": 5,
+      "norm_label": "an empty dict fails when the schema has required fields.",
+      "id": "tests_test_all_schemas_rationale_252"
+    },
+    {
+      "label": "Every schema should have a description field for documentation.",
+      "file_type": "rationale",
+      "source_file": "tests/test_all_schemas.py",
+      "source_location": "L268",
+      "community": 4,
+      "norm_label": "every schema should have a description field for documentation.",
+      "id": "tests_test_all_schemas_rationale_268"
+    },
+    {
+      "label": "Verify we discovered the expected number of schemas (15 total).",
+      "file_type": "rationale",
+      "source_file": "tests/test_all_schemas.py",
+      "source_location": "L276",
+      "community": 4,
+      "norm_label": "verify we discovered the expected number of schemas (15 total).",
+      "id": "tests_test_all_schemas_rationale_276"
+    },
+    {
+      "label": "Every good payload key maps to a discovered schema.",
+      "file_type": "rationale",
+      "source_file": "tests/test_all_schemas.py",
+      "source_location": "L284",
+      "community": 4,
+      "norm_label": "every good payload key maps to a discovered schema.",
+      "id": "tests_test_all_schemas_rationale_284"
+    },
+    {
+      "label": "Every bad payload key maps to a discovered schema.",
+      "file_type": "rationale",
+      "source_file": "tests/test_all_schemas.py",
+      "source_location": "L293",
+      "community": 4,
+      "norm_label": "every bad payload key maps to a discovered schema.",
+      "id": "tests_test_all_schemas_rationale_293"
+    },
+    {
       "label": "conftest.py",
       "file_type": "code",
       "source_file": "tests/conftest.py",
@@ -2123,7 +2240,7 @@
       "file_type": "code",
       "source_file": "tests/test_loader.py",
       "source_location": "L1",
-      "community": 5,
+      "community": 0,
       "norm_label": "test_loader.py",
       "id": "tests_test_loader_py"
     },
@@ -2150,7 +2267,7 @@
       "file_type": "code",
       "source_file": "tests/test_validator.py",
       "source_location": "L1",
-      "community": 4,
+      "community": 3,
       "norm_label": "test_validator.py",
       "id": "tests_test_validator_py"
     },
@@ -2159,7 +2276,7 @@
       "file_type": "code",
       "source_file": "tests/test_models.py",
       "source_location": "L1",
-      "community": 0,
+      "community": 1,
       "norm_label": "test_models.py",
       "id": "tests_test_models_py"
     },
@@ -2177,7 +2294,7 @@
       "file_type": "code",
       "source_file": "src/aethon_schema_validator/validator.py",
       "source_location": "L1",
-      "community": 1,
+      "community": 2,
       "norm_label": "validator.py",
       "id": "src_aethon_schema_validator_validator_py"
     },
@@ -2186,7 +2303,7 @@
       "file_type": "code",
       "source_file": "src/aethon_schema_validator/models.py",
       "source_location": "L1",
-      "community": 0,
+      "community": 1,
       "norm_label": "models.py",
       "id": "src_aethon_schema_validator_models_py"
     },
@@ -2204,7 +2321,7 @@
       "file_type": "code",
       "source_file": "src/aethon_schema_validator/loader.py",
       "source_location": "L1",
-      "community": 2,
+      "community": 0,
       "norm_label": "loader.py",
       "id": "src_aethon_schema_validator_loader_py"
     },
@@ -3268,6 +3385,16 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "tests/test_all_schemas.py",
+      "source_location": "L33",
+      "weight": 1.0,
+      "source": "tests_test_all_schemas_rationale_33",
+      "target": "tests_test_all_schemas_discover_schemas",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_all_schemas.py",
       "source_location": "L34",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -3333,6 +3460,16 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "tests/test_all_schemas.py",
+      "source_location": "L50",
+      "weight": 1.0,
+      "source": "tests_test_all_schemas_rationale_50",
+      "target": "tests_test_all_schemas_schema_id",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_all_schemas.py",
       "source_location": "L51",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -3343,11 +3480,11 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "tests/test_all_schemas.py",
-      "source_location": "L202",
+      "source_location": "L112",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_test_all_schemas_rationale_202",
-      "target": "tests_test_all_schemas_clear_cache"
+      "source": "tests_test_all_schemas_rationale_112",
+      "target": "tests_test_all_schemas_clear_cache",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
@@ -3359,6 +3496,16 @@
       "weight": 1.0,
       "source": "tests_test_all_schemas_clear_cache",
       "target": "aethon_schema_validator_loader_clear_cache"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_all_schemas.py",
+      "source_location": "L202",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_all_schemas_rationale_202",
+      "target": "tests_test_all_schemas_clear_cache"
     },
     {
       "relation": "method",
@@ -3414,11 +3561,31 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "tests/test_all_schemas.py",
+      "source_location": "L122",
+      "weight": 1.0,
+      "source": "tests_test_all_schemas_rationale_122",
+      "target": "tests_test_all_schemas_testschemacontract",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_all_schemas.py",
       "source_location": "L212",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "tests_test_all_schemas_rationale_212",
       "target": "tests_test_all_schemas_testschemacontract"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_all_schemas.py",
+      "source_location": "L125",
+      "weight": 1.0,
+      "source": "tests_test_all_schemas_rationale_125",
+      "target": "tests_test_all_schemas_testschemacontract_test_schema_is_valid_json",
+      "confidence_score": 1.0
     },
     {
       "relation": "rationale_for",
@@ -3434,11 +3601,11 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "tests/test_all_schemas.py",
-      "source_location": "L224",
+      "source_location": "L134",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_test_all_schemas_rationale_224",
-      "target": "tests_test_all_schemas_testschemacontract_test_schema_loads_without_error"
+      "source": "tests_test_all_schemas_rationale_134",
+      "target": "tests_test_all_schemas_testschemacontract_test_schema_loads_without_error",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
@@ -3455,11 +3622,21 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "tests/test_all_schemas.py",
-      "source_location": "L229",
+      "source_location": "L224",
       "weight": 1.0,
       "confidence_score": 1.0,
-      "source": "tests_test_all_schemas_rationale_229",
-      "target": "tests_test_all_schemas_testschemacontract_test_good_payload_passes"
+      "source": "tests_test_all_schemas_rationale_224",
+      "target": "tests_test_all_schemas_testschemacontract_test_schema_loads_without_error"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_all_schemas.py",
+      "source_location": "L139",
+      "weight": 1.0,
+      "source": "tests_test_all_schemas_rationale_139",
+      "target": "tests_test_all_schemas_testschemacontract_test_good_payload_passes",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
@@ -3487,11 +3664,21 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "tests/test_all_schemas.py",
-      "source_location": "L240",
+      "source_location": "L229",
       "weight": 1.0,
       "confidence_score": 1.0,
-      "source": "tests_test_all_schemas_rationale_240",
-      "target": "tests_test_all_schemas_testschemacontract_test_bad_payload_fails"
+      "source": "tests_test_all_schemas_rationale_229",
+      "target": "tests_test_all_schemas_testschemacontract_test_good_payload_passes"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_all_schemas.py",
+      "source_location": "L150",
+      "weight": 1.0,
+      "source": "tests_test_all_schemas_rationale_150",
+      "target": "tests_test_all_schemas_testschemacontract_test_bad_payload_fails",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
@@ -3519,11 +3706,21 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "tests/test_all_schemas.py",
-      "source_location": "L252",
+      "source_location": "L240",
       "weight": 1.0,
       "confidence_score": 1.0,
-      "source": "tests_test_all_schemas_rationale_252",
-      "target": "tests_test_all_schemas_testschemacontract_test_empty_dict_reports_missing_required"
+      "source": "tests_test_all_schemas_rationale_240",
+      "target": "tests_test_all_schemas_testschemacontract_test_bad_payload_fails"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_all_schemas.py",
+      "source_location": "L162",
+      "weight": 1.0,
+      "source": "tests_test_all_schemas_rationale_162",
+      "target": "tests_test_all_schemas_testschemacontract_test_empty_dict_reports_missing_required",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
@@ -3551,11 +3748,41 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "tests/test_all_schemas.py",
+      "source_location": "L252",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_test_all_schemas_rationale_252",
+      "target": "tests_test_all_schemas_testschemacontract_test_empty_dict_reports_missing_required"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_all_schemas.py",
+      "source_location": "L178",
+      "weight": 1.0,
+      "source": "tests_test_all_schemas_rationale_178",
+      "target": "tests_test_all_schemas_test_schema_has_description",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_all_schemas.py",
       "source_location": "L268",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "tests_test_all_schemas_rationale_268",
       "target": "tests_test_all_schemas_test_schema_has_description"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_all_schemas.py",
+      "source_location": "L186",
+      "weight": 1.0,
+      "source": "tests_test_all_schemas_rationale_186",
+      "target": "tests_test_all_schemas_test_discovered_schema_count",
+      "confidence_score": 1.0
     },
     {
       "relation": "rationale_for",
@@ -3571,11 +3798,31 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "tests/test_all_schemas.py",
+      "source_location": "L194",
+      "weight": 1.0,
+      "source": "tests_test_all_schemas_rationale_194",
+      "target": "tests_test_all_schemas_test_all_good_payloads_have_schemas",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_all_schemas.py",
       "source_location": "L284",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "tests_test_all_schemas_rationale_284",
       "target": "tests_test_all_schemas_test_all_good_payloads_have_schemas"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_all_schemas.py",
+      "source_location": "L203",
+      "weight": 1.0,
+      "source": "tests_test_all_schemas_rationale_203",
+      "target": "tests_test_all_schemas_test_all_bad_payloads_have_schemas",
+      "confidence_score": 1.0
     },
     {
       "relation": "rationale_for",
@@ -5872,5 +6119,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "34d527e3523bb9e72797f27a3c0cb702dff86baa"
+  "built_at_commit": "1fc4ddd2f60215caaeb6d28add3dbe061fc20604"
 }
