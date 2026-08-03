@@ -95,6 +95,8 @@ _GOOD_PAYLOADS: dict[str, dict[str, Any]] = {
         "epic_id": "GLPW-E4",
         "new_status": "building",
         "gitlab_issue_iid": "42",
+        "trace_id": "wf-run-123-epic-E4-building",
+        "initiative": "BGPI",
     },
 }
 
