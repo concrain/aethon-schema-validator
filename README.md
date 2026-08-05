@@ -1,3 +1,11 @@
+---
+module: infra/sidecar/schema-validator
+type: library
+owner: god-node
+depends: [infra/schemas]
+consumers: [infra/sidecar/chassis]
+---
+
 # aethon-schema-validator
 
 JSON Schema validation for aethon event payloads and configuration.
