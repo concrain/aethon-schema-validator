@@ -4,6 +4,7 @@ type: library
 owner: god-node
 depends: [infra/schemas]
 consumers: [infra/sidecar/chassis]
+last-verified: 2026-08-06
 ---
 
 # aethon-schema-validator
@@ -48,8 +49,15 @@ assert result.valid
 
 | Symbol | Type | Description |
 |--------|------|-------------|
-| `validate` | function | Validate a payload against a JSON Schema; returns `ValidationResult` |
-| `ValidationResult` | dataclass | Result with `.valid` (bool) and `.errors` (list of error strings) |
+| `validate` | function | Validate a payload against a JSON Schema dict; returns `ValidationResult` |
+| `validate_file` | function | Validate a payload against a schema loaded from a file path |
+| `validate_by_name` | function | Validate a payload against a schema resolved by name/version from `AETHON_SCHEMAS_DIR` |
+| `load_schema` | function | Load and cache a JSON Schema from a file path |
+| `load_schema_by_name` | function | Resolve `<schemas_dir>/<name>/<version>/schema.json` and load it |
+| `clear_cache` | function | Discard all cached schemas (useful in tests) |
+| `ValidationResult` | dataclass | Result with `.valid` (bool), `.errors` (list of error strings), `.schema_id` (str or None) |
+| `SchemaNotFoundError` | exception | Raised when a schema file or schemas directory cannot be located |
+| `SchemaParseError` | exception | Raised when a schema file contains invalid JSON |
 
 ## Error handling
 
@@ -57,7 +65,10 @@ assert result.valid
 |----------|----------|
 | Payload conforms to schema | `validate()` returns `ValidationResult(valid=True, errors=[])` |
 | Payload violates schema | `validate()` returns `ValidationResult(valid=False, errors=[...])` |
-| Invalid schema | `jsonschema.SchemaError` propagates (caller bug) |
+| Schema file not found | `SchemaNotFoundError` raised from `load_schema` / `validate_file` / `validate_by_name` |
+| Schema file contains invalid JSON | `SchemaParseError` raised from `load_schema` |
+| `AETHON_SCHEMAS_DIR` not set (and no explicit dir) | `SchemaNotFoundError` raised from `validate_by_name` / `load_schema_by_name` |
+| Invalid schema (malformed JSON Schema) | `jsonschema.SchemaError` propagates (caller bug) |
 
 ## Configuration
 
