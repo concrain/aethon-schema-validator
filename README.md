@@ -2,8 +2,8 @@
 module: infra/sidecar/schema-validator
 type: library
 owner: god-node
-depends: [infra/schemas]
-consumers: [infra/sidecar/chassis]
+depends: []
+consumers: [infra/sidecar/chassis, infra/gitlab-pipeline/projector]
 last-verified: 2026-08-06
 ---
 
@@ -84,8 +84,8 @@ assert result.valid
 graph TD
     A[aethon-schema-validator] -->|depends on| B[jsonschema]
     C[aethon-chassis] -->|re-exports| A
-    D[service consumers] -->|via chassis or direct| A
-    E[aethon-state-machine] -.->|event validation| A
+    D[gitlab-pipeline projector] -->|validate_by_name, direct import| A
+    E[other chassis consumers] -->|via chassis| C
 ```
 
 ## References
