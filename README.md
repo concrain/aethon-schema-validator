@@ -3,7 +3,7 @@ module: infra/sidecar/schema-validator
 type: library
 owner: god-node
 depends: []
-consumers: [infra/sidecar/chassis, infra/gitlab-pipeline/projector]
+consumers: [infra/sidecar/chassis, infra/gitlab-pipeline]
 last-verified: 2026-08-06
 ---
 
