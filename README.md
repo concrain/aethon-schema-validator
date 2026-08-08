@@ -91,3 +91,6 @@ graph TD
 ## References
 
 - `graphify-out/GRAPH_REPORT.md` for the real dependency graph
+
+
+Last verified: 2026-08-08
