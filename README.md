@@ -4,6 +4,7 @@ type: library
 owner: god-node
 depends: []
 consumers: [infra/sidecar/chassis, infra/gitlab-pipeline]
+related: [brain:rule:test-coverage-gates, brain:arch:service-contract]
 last-verified: 2026-08-06
 ---
 
