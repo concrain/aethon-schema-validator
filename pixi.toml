@@ -11,7 +11,7 @@ aethon-schema-validator = { path = ".", editable = true }
 jsonschema = ">=4.0"
 
 [tasks]
-test = "pytest tests/ -v --cov=aethon_schema_validator --cov-report=term-missing --cov-fail-under=90"
+test = "pytest tests/ -v --cov=aethon_schema_validator --cov-report=term-missing --cov-report=json --cov-fail-under=90"
 lint = "ruff check src/ tests/"
 typecheck = "pyright src/"
 
