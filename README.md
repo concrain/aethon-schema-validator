@@ -5,7 +5,7 @@ owner: god-node
 depends: []
 consumers: [infra/sidecar/chassis, infra/gitlab-pipeline]
 related: [brain:rule:test-coverage-gates, brain:arch:service-contract]
-last-verified: 2026-08-06
+last-verified: 2026-08-24T06:25:19Z
 ---
 
 # aethon-schema-validator
@@ -94,4 +94,4 @@ graph TD
 - `graphify-out/GRAPH_REPORT.md` for the real dependency graph
 
 
-Last verified: 2026-08-08
+Last verified: 2026-08-24
