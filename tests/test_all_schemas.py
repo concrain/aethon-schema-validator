@@ -90,14 +90,16 @@ _GOOD_PAYLOADS: dict[str, dict[str, Any]] = {
         "status": "success",
         "summary": "All tests pass",
     },
-    "epic-status-changed/v1": {
-        "event_type": "epic_status_changed",
-        "epic_id": "GLPW-E4",
+    "phase-status-changed/v1": {
+        "event_type": "phase_status_changed",
+        "phase_id": "P4",
         "new_status": "building",
         "gitlab_issue_iid": "42",
-        "trace_id": "wf-run-123-epic-E4-building",
+        "trace_id": "0af7651916cd43dd8448eb211c80319c",
+        "traceparent": "00-0af7651916cd43dd8448eb211c80319c-b7ad6b7169203331-01",
         "initiative": "BGPI",
     },
+    "openobserve-dashboard/v5": json.loads((Path(__file__).parent / "fixtures" / "openobserve-dashboard-v5.json").read_text()),
 }
 
 
@@ -109,7 +111,8 @@ _BAD_PAYLOADS: dict[str, dict[str, Any]] = {
     "heartbeat-result/v1": {"items_checked": -1},  # below minimum + missing fields
     "monitor-alert/v1": {"http_status": "not_an_int"},  # wrong type + missing fields
     "worker-verdict/v1": {"status": "invalid"},  # wrong enum + missing summary
-    "epic-status-changed/v1": {"new_status": "invalid_status"},  # wrong enum + missing fields
+    "phase-status-changed/v1": {"new_status": "invalid_status"},  # wrong enum + missing fields
+    "openobserve-dashboard/v5": {"version": 4, "title": "x"},  # wrong const + missing tabs
 }
 
 
@@ -192,9 +195,8 @@ def test_schema_has_description(schema_path: Path) -> None:
 
 
 def test_discovered_schema_count() -> None:
-    """Verify we discovered the expected number of schemas (6 total)."""
-    assert len(_ALL_SCHEMAS) == 6, (
-        f"Expected 6 schemas, found {len(_ALL_SCHEMAS)}: "
+    assert len(_ALL_SCHEMAS) == len(_GOOD_PAYLOADS), (
+        f"Expected {len(_GOOD_PAYLOADS)} schemas, found {len(_ALL_SCHEMAS)}: "
         f"{[_schema_id(p) for p in _ALL_SCHEMAS]}"
     )
 
