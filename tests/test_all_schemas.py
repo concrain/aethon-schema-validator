@@ -1,9 +1,9 @@
 """Contract tests — validate every schema.json across the aethon schemas tree.
 
-Discovers schema.json files under infra/sidecar/schemas/ (5 schemas).
+Discovers every schema.json under infra/sidecar/schemas/, the one schema home.
 For each schema, validates:
   1. The schema itself is valid JSON and parseable
-  2. A known-good payload passes validation
+  2. A known-good payload passes validation: the `example.json` beside the schema, or the table below
   3. A known-bad payload (empty dict) fails validation (where the schema has required fields)
 
 Excludes:
@@ -90,15 +90,6 @@ _GOOD_PAYLOADS: dict[str, dict[str, Any]] = {
         "status": "success",
         "summary": "All tests pass",
     },
-    "phase-status-changed/v1": {
-        "event_type": "phase_status_changed",
-        "phase_id": "P4",
-        "new_status": "building",
-        "gitlab_issue_iid": "42",
-        "trace_id": "0af7651916cd43dd8448eb211c80319c",
-        "traceparent": "00-0af7651916cd43dd8448eb211c80319c-b7ad6b7169203331-01",
-        "initiative": "BGPI",
-    },
     "openobserve-dashboard/v5": json.loads((Path(__file__).parent / "fixtures" / "openobserve-dashboard-v5.json").read_text()),
 }
 
@@ -111,12 +102,28 @@ _BAD_PAYLOADS: dict[str, dict[str, Any]] = {
     "heartbeat-result/v1": {"items_checked": -1},  # below minimum + missing fields
     "monitor-alert/v1": {"http_status": "not_an_int"},  # wrong type + missing fields
     "worker-verdict/v1": {"status": "invalid"},  # wrong enum + missing summary
-    "phase-status-changed/v1": {"new_status": "invalid_status"},  # wrong enum + missing fields
     "openobserve-dashboard/v5": {"version": 4, "title": "x"},  # wrong const + missing tabs
 }
 
 
 _ALL_SCHEMAS = _discover_schemas()
+
+
+def _good_payload(schema_path: Path) -> dict[str, Any] | None:
+    example = schema_path.with_name("example.json")
+    examples = sorted(schema_path.with_name("examples").glob("*.json"))
+    if example.exists():
+        return json.loads(example.read_text())
+    if examples:
+        return json.loads(examples[0].read_text())
+    return _GOOD_PAYLOADS.get(_schema_id(schema_path))
+
+
+def _bad_payload(schema_path: Path) -> dict[str, Any] | None:
+    schema = json.loads(schema_path.read_text())
+    if "event_type" in schema.get("properties", {}):
+        return {"event_type": schema_path.parent.parent.name, "not_a_field": "x"}
+    return _BAD_PAYLOADS.get(_schema_id(schema_path))
 
 
 @pytest.fixture(autouse=True)
@@ -150,10 +157,10 @@ class TestSchemaContract:
     def test_good_payload_passes(self, schema_path: Path) -> None:
         """A known-good payload validates successfully."""
         key = _schema_id(schema_path)
-        if key not in _GOOD_PAYLOADS:
-            pytest.skip(f"No good payload defined for {key}")
+        payload = _good_payload(schema_path)
+        assert payload is not None, f"No good payload for {key}: add example.json beside the schema"
         schema = load_schema(schema_path)
-        result = validate(_GOOD_PAYLOADS[key], schema)
+        result = validate(payload, schema)
         assert result.valid is True, (
             f"Good payload should pass for {key}: {result.errors}"
         )
@@ -161,10 +168,11 @@ class TestSchemaContract:
     def test_bad_payload_fails(self, schema_path: Path) -> None:
         """A known-bad payload fails validation with at least one error."""
         key = _schema_id(schema_path)
-        if key not in _BAD_PAYLOADS:
+        payload = _bad_payload(schema_path)
+        if payload is None:
             pytest.skip(f"No bad payload defined for {key}")
         schema = load_schema(schema_path)
-        result = validate(_BAD_PAYLOADS[key], schema)
+        result = validate(payload, schema)
         assert result.valid is False, (
             f"Bad payload should fail for {key}"
         )
@@ -194,11 +202,9 @@ def test_schema_has_description(schema_path: Path) -> None:
     )
 
 
-def test_discovered_schema_count() -> None:
-    assert len(_ALL_SCHEMAS) == len(_GOOD_PAYLOADS), (
-        f"Expected {len(_GOOD_PAYLOADS)} schemas, found {len(_ALL_SCHEMAS)}: "
-        f"{[_schema_id(p) for p in _ALL_SCHEMAS]}"
-    )
+def test_every_schema_has_a_good_payload() -> None:
+    missing = [_schema_id(p) for p in _ALL_SCHEMAS if _good_payload(p) is None]
+    assert not missing, f"schemas without example.json or a table row: {missing}"
 
 
 def test_all_good_payloads_have_schemas() -> None:
