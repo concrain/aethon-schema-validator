@@ -95,3 +95,7 @@ graph TD
 
 
 Last verified: 2026-08-24
+
+## License
+
+MIT. See [LICENSE](LICENSE).

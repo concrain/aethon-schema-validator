@@ -3,6 +3,7 @@ requires = ["hatchling==1.27.0"]
 build-backend = "hatchling.build"
 
 [project]
+license = "MIT"
 name = "aethon-schema-validator"
 version = "0.1.2"
 description = "JSON Schema validation for aethon event payloads and configuration"
