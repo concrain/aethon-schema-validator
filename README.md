@@ -22,11 +22,21 @@ crossing a service boundary.
 
 ## Install
 
+This package is part of the aethon sidecar family. Clone it beside the other packages with the one-command bootstrap in the [aethon-chassis README](https://github.com/concrain/aethon-chassis#workspace-layout), then add it to your `pixi.toml` as a path dependency:
+
 ```toml
-# pixi.toml
 [pypi-dependencies]
 aethon-schema-validator = { path = "../schema-validator", editable = true }
 ```
+
+Or take it through the chassis, which re-exports every sidecar from one install:
+
+```toml
+[pypi-dependencies]
+aethon-chassis = { path = "../chassis", editable = true }
+```
+
+Source: https://github.com/concrain/aethon-schema-validator
 
 ## Usage
 
