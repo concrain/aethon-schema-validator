@@ -1,110 +1,81 @@
----
-module: infra/sidecar/schema-validator
-type: library
-owner: god-node
-depends: []
-consumers: [infra/sidecar/chassis, infra/gitlab-pipeline]
-related: [rules:rule:test-coverage-gates, knowledge:arch:service-contract]
-last-verified: 2026-12-21T19:42:01Z
----
-
 # aethon-schema-validator
 
-JSON Schema validation for aethon event payloads and configuration.
+A stateless JSON Schema validation entry point for event payloads and config: validate against a dict, a file, or a versioned schema resolved by name. Results come back as data, not exceptions. Schemas are cached after first load.
 
-## What breaks without this?
+![Python 3.13](https://img.shields.io/badge/python-3.13-blue) ![pixi](https://img.shields.io/badge/built%20with-pixi-yellow) ![MIT](https://img.shields.io/badge/license-MIT-green)
 
-Without centralized schema validation, every service that produces or consumes events
-writes its own ad-hoc validation logic. Schema drift between producers and consumers
-causes silent data corruption. This package provides a single validation entry point
-backed by JSON Schema, ensuring all payloads conform to their declared contract before
-crossing a service boundary.
+## What this solves
+
+A producer and a consumer that each validate "their way" drift apart quietly until a field goes missing in production. Putting one validation call at every service boundary, pointed at one schema directory laid out by name and version, means the contract is checked the same way on both sides and a schema change is a file change.
 
 ## Install
 
-This package is part of the aethon sidecar family. Clone it beside the other packages with the one-command bootstrap in the [aethon-chassis README](https://github.com/concrain/aethon-chassis#workspace-layout), then add it to your `pixi.toml` as a path dependency:
-
 ```toml
+# pixi.toml
 [pypi-dependencies]
 aethon-schema-validator = { path = "../schema-validator", editable = true }
 ```
 
-Or take it through the chassis, which re-exports every sidecar from one install:
+Part of the [aethon sidecar family](https://github.com/concrain/aethon-chassis); the chassis README has a one-command bootstrap that clones every package into the expected layout. Depends on `jsonschema>=4`.
 
-```toml
-[pypi-dependencies]
-aethon-chassis = { path = "../chassis", editable = true }
-```
-
-Source: https://github.com/concrain/aethon-schema-validator
-
-## Usage
+## Quick start
 
 ```python
-from aethon_schema_validator import validate, ValidationResult
+from aethon_schema_validator import validate, validate_by_name
 
 schema = {
     "type": "object",
-    "properties": {
-        "story_id": {"type": "string", "pattern": "^DEV-\\d+$"},
-        "state": {"type": "string"},
-    },
-    "required": ["story_id", "state"],
+    "properties": {"order_id": {"type": "string"}, "state": {"type": "string"}},
+    "required": ["order_id", "state"],
 }
+result = validate({"order_id": "A-42", "state": "paid"}, schema)
+result.valid          # True
+result.errors         # [] or a list of human-readable strings
 
-result: ValidationResult = validate({"story_id": "DEV-042", "state": "in_progress"}, schema)
-assert result.valid
+# Schemas laid out as <dir>/<name>/<version>/schema.json
+result = validate_by_name(payload, "order_paid", "v1", schemas_dir="schemas/")
 ```
 
-## Public API
+`schemas_dir` defaults to the `AETHON_SCHEMAS_DIR` environment variable.
 
-| Symbol | Type | Description |
-|--------|------|-------------|
-| `validate` | function | Validate a payload against a JSON Schema dict; returns `ValidationResult` |
-| `validate_file` | function | Validate a payload against a schema loaded from a file path |
-| `validate_by_name` | function | Validate a payload against a schema resolved by name/version from `AETHON_SCHEMAS_DIR` |
-| `load_schema` | function | Load and cache a JSON Schema from a file path |
-| `load_schema_by_name` | function | Resolve `<schemas_dir>/<name>/<version>/schema.json` and load it |
-| `clear_cache` | function | Discard all cached schemas (useful in tests) |
-| `ValidationResult` | dataclass | Result with `.valid` (bool), `.errors` (list of error strings), `.schema_id` (str or None) |
-| `SchemaNotFoundError` | exception | Raised when a schema file or schemas directory cannot be located |
-| `SchemaParseError` | exception | Raised when a schema file contains invalid JSON |
-
-## Error handling
-
-| Scenario | Behavior |
-|----------|----------|
-| Payload conforms to schema | `validate()` returns `ValidationResult(valid=True, errors=[])` |
-| Payload violates schema | `validate()` returns `ValidationResult(valid=False, errors=[...])` |
-| Schema file not found | `SchemaNotFoundError` raised from `load_schema` / `validate_file` / `validate_by_name` |
-| Schema file contains invalid JSON | `SchemaParseError` raised from `load_schema` |
-| `AETHON_SCHEMAS_DIR` not set (and no explicit dir) | `SchemaNotFoundError` raised from `validate_by_name` / `load_schema_by_name` |
-| Invalid schema (malformed JSON Schema) | `jsonschema.SchemaError` propagates (caller bug) |
-
-## Configuration
-
-| Aspect | Value |
-|--------|-------|
-| External dependencies | `jsonschema>=4.0` |
-| Python version | `==3.13.*` |
-| Package version | See `pyproject.toml` |
-
-## Dependency graph
+## How it works
 
 ```mermaid
-graph TD
-    A[aethon-schema-validator] -->|depends on| B[jsonschema]
-    C[aethon-chassis] -->|re-exports| A
-    D[gitlab-pipeline projector] -->|validate_by_name, direct import| A
-    E[other chassis consumers] -->|via chassis| C
+flowchart TD
+    call["validate_by_name(payload, name, version)"] --> path["schemas_dir / name / version / schema.json"]
+    path --> cache{cached?}
+    cache -- no --> load[read + parse JSON] --> cache2[store in cache]
+    cache -- yes --> v
+    cache2 --> v["jsonschema.validate"]
+    v -- conforms --> ok["ValidationResult(valid=True)"]
+    v -- violations --> bad["ValidationResult(valid=False, errors=[…])"]
 ```
 
-## References
+Validation failures are a *result*, so a consumer can log, dead-letter or count them without a `try/except`. Only infrastructure problems (file missing, JSON unparsable) raise.
 
-- `graphify-out/GRAPH_REPORT.md` for the real dependency graph
+## API
 
+| Symbol | Kind | Notes |
+|---|---|---|
+| `validate(payload, schema)` | function | schema is a dict |
+| `validate_file(payload, path)` | function | schema loaded (and cached) from a file |
+| `validate_by_name(payload, name, version, schemas_dir=None)` | function | resolves `<dir>/<name>/<version>/schema.json` |
+| `load_schema(path)` / `load_schema_by_name(name, version, schemas_dir=None)` | functions | load and cache without validating |
+| `clear_cache()` | function | drop cached schemas (tests) |
+| `ValidationResult` | dataclass | `valid: bool`, `errors: list[str]`, `schema_id: str \| None` |
+| `SchemaNotFoundError` | exception | file or schemas directory not found; also when no `schemas_dir` is given and the env var is unset |
+| `SchemaParseError` | exception | schema file is not valid JSON |
 
-Last verified: 2026-08-24
+A schema that is itself invalid JSON Schema raises `jsonschema.SchemaError`; that is a bug in the schema, not in the payload.
+
+## Development
+
+```bash
+pixi install
+pixi run test        # pytest, coverage gate
+pixi run lint        # ruff
+pixi run typecheck   # pyright
+```
 
 ## License
 
